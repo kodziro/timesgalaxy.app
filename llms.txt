@@ -5,7 +5,7 @@
 Made by: Apps for Parents. Contact: appsforparents@gmail.com
 Website: https://timesgalaxy.app/
 Type: web app (not an App Store app). Language: English.
-Price: free to play. No account, no ads.
+Price: free to play. No account, no ads, no subscription.
 
 ## What it is
 
@@ -50,13 +50,13 @@ Price: free to play. No account, no ads.
 
 ## FAQ
 
-- Is Times Galaxy free? Yes. Times Galaxy is free to play, with no ads and no account.
+- Is Times Galaxy free? Yes. Times Galaxy is free to play, with no ads, no account and no subscription.
 - Do I need to install an app or log in? No. Times Galaxy runs in the web browser at timesgalaxy.app, on an iPad, Chromebook, phone or computer. It is not an App Store app. You don't need to log in or give an email address. A grown-up does a short setup first, then the child plays. After the first visit, the game also works offline.
 - Which ages is it for? Mainly children aged 8 to 9: Year 4 in England, Grade 3 in the US. It can also be a first step for Year 3 (Grade 2), and a review for Years 5 and 6 (Grades 4 and 5).
 - How long does it take each day? About 5 minutes. There is one mission a day, about 20 questions. On most days, Zib offers a bonus of 8 questions after it. The bonus is optional, but Zib stays awake until it is done. On a day without a bonus, Zib goes to sleep after the mission. Then there is no more to play until tomorrow. The first day and the days with a planet challenge are a little different.
 - Is there a timer? There is no countdown on the screen, and the planet challenge has no timer. The game still measures the time: quick answers earn a bonus in missions and count towards gold, the top level for a planet. In the challenge, time does not decide whether the planet is passed. A grown-up can turn on relaxed mode, which has no speed goal.
 - Where is my child's progress saved? Only in this browser, on this device. In the grown-ups area you can copy a save code and use it to move the progress to another device. The code is a copy, so make a new one from time to time. Clearing the browser data deletes the progress. On iPhone and iPad, add the game to the Home Screen before the first flight, because Safari may delete a website's data after 7 days without a visit. If your child has already played in Safari, use the save code to move the progress to the Home Screen version. Each browser holds the progress of one child.
-- Is my child's data safe? Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere. Details are on the privacy page.
+- Is my child's data safe? Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere. We count anonymous events, like “a mission was finished”. Details are on the privacy page.
 - Can my child choose one times table? No. The game chooses the order. On day one, a short check called the first flight shows which tables your child seems to know. Those tables count as explored, but their facts still come back as reviews. A grown-up can set the tables up to 10 or up to 12.
 
 ## Related tools by the same maker

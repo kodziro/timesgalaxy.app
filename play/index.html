@@ -120,6 +120,48 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 .key.go { background: var(--cyan); color: var(--on-bright); border: 0; }
 .key:active { transform: translateY(2px); }
 
+/* Short windows (phones with the browser bars): the question with its whole keypad, and the main button of the map
+   and of the new-fact card, are on the screen without scrolling. The sticky rule is for the smallest phones. */
+@media (max-height: 860px) {
+  #app:has(.qcard, .galaxy, .meet) { padding-block: 10px; gap: 8px; min-height: calc(100% - 16px); }
+  #app:has(.galaxy, .meet) .bubble { margin-bottom: 10px; }
+  #app .galaxy { height: clamp(320px, calc(100svh - 316px), 560px); margin-top: 16px; } /* room for the small rockets above the top planets */
+  .maphead { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: 10px; }
+  .maphead .display { font-size: 22px !important; }
+  .maphead .muted { font-size: 14px; }
+  #app:has(.galaxy) .zibline > svg { width: 60px; height: 60px; }
+  #app:has(.galaxy) .row.wrap { gap: 6px; }
+  #app:has(.galaxy) .pill { padding-inline: 8px; }
+  #app .meet { gap: 10px; padding: 12px; }
+  #app .meet .display { font-size: 40px !important; }
+  #app:has(.galaxy) :is(#goLaunch, #goChallenge, #goBonus), #meetGo { min-height: 56px !important; position: sticky; bottom: 10px; z-index: 3; }
+  .qcard { padding: 10px 16px; gap: 8px; border-radius: 22px; }
+  .q { font-size: 56px; }
+  .answer { height: 60px; font-size: 40px; }
+  .feedback { min-height: 30px; }
+  .keypad { gap: 8px; }
+  .key { min-height: clamp(48px, 7vh, 60px); }
+  #app:has(.qcard) .bubble { margin-bottom: 10px; }
+}
+@media (max-height: 640px) {
+  #app .galaxy { height: clamp(276px, calc(100svh - 272px), 560px); }
+  .maphead .display { display: none; }
+  #app:has(.galaxy) .row.wrap { gap: 4px; }
+  #app:has(.galaxy) .pill { padding-inline: 6px; font-size: 14px; }
+  .qcard { flex-flow: row wrap; justify-content: center; column-gap: 20px; row-gap: 4px; padding: 8px 12px; }
+  .q { font-size: 48px; }
+  .answer { min-width: 110px; height: 54px; font-size: 36px; }
+  .feedback { flex-basis: 100%; }
+  .key { min-height: 44px; font-size: 26px; }
+  #app:has(.qcard) .zibline svg { height: 52px; width: auto; }
+  #app:has(.qcard) .bubble .spk svg { height: 16px; }
+}
+@media (max-height: 640px) and (max-width: 340px) {
+  .qcard { column-gap: 12px; padding: 6px 8px; }
+  .q { font-size: 40px; }
+  .answer { min-width: 92px; height: 48px; font-size: 32px; }
+}
+
 .dots { display: grid; gap: 3px; flex: 1; }
 .dots span { height: 10px; border-radius: 3px; background: #1F2866; }
 .dots span.done { background: var(--cyan); box-shadow: 0 0 6px var(--cyan); }
@@ -328,6 +370,8 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
     S.day = d; save(); return true;
   }
   var ACTIVE = { play: 1, flight: 1, missionEnd: 1, challengeEnd: 1 }; // views that still use T and today's day
+  // where the app opens: the intro comes only after the setup was finished with the button (S.setupDone)
+  function startView() { return S.flightDone ? "map" : S.setupDone ? "intro" : "setup"; }
   function load() { try { var raw = localStorage.getItem(SAVE_KEY); if (raw) { var s = JSON.parse(raw); if (s && s.facts) return s; } } catch (e) {} return null; }
   function save() {
     S.savedAt = Date.now(); var json = JSON.stringify(S);
@@ -356,7 +400,7 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
         if (S && S.facts && (S.savedAt || 0) >= (s.savedAt || 0)) return;          // localStorage copy is as new
         if (ACTIVE[view] || view === "grownups") return;                           // never swap the save under a running game
         S = upgrade(s); try { localStorage.setItem(SAVE_KEY, g.result); } catch (e) {}
-        view = S.flightDone ? "map" : "intro"; render();
+        view = startView(); render();
       };
     });
   }
@@ -870,7 +914,7 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
     } else if (bonusOk()) { line = ready ? "Challenge ×" + cur + " tomorrow! Quick bonus now?" : "Mission done! Quick bonus?"; mood = "cheer"; btn = '<button class="btn secondary" id="goBonus" style="min-height:60px;font-size:22px">Bonus mission · ' + BONUS_LEN + ' questions</button>'; }
     else { line = ready && !S.challengeDay[d] ? "Challenge ×" + cur + " tomorrow! Sleep well, " + nm() + "." : "Great flying, " + nm() + "! See you tomorrow."; mood = "sleep"; }
     return '<div class="row between">' + topPills() + gpButton() + '</div>' +
-      '<div><div class="display" style="font-size:32px">Times Galaxy</div><div class="muted" style="font-weight:800">' + exploredCount() + ' of ' + o.length + ' planets explored</div></div>' +
+      '<div class="maphead"><div class="display" style="font-size:32px">Times Galaxy</div><div class="muted" style="font-weight:800">' + exploredCount() + ' of ' + o.length + ' planets explored</div></div>' +
       '<div class="galaxy"><svg viewBox="0 0 354 520" preserveAspectRatio="none" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="#3A4590" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' +
       '<polyline points="' + donePts + '" fill="none" stroke="#3DE0FF" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>' + planets + ship + '</div>' +
       zibLine(mood, line, 80) + btn;
@@ -1224,7 +1268,7 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
       save(); render(); return;
     }
     switch (b.id) {
-      case "startSetup": readSettings(); go("intro"); break;
+      case "startSetup": S.setupDone = true; readSettings(); go("intro"); break;
       case "takeoff": startFlight(); break;
       case "dunno": if (!busy && T && T.type === "flight") flightAnswer(null); break;
       case "toMap": T = null; go("map"); break;
@@ -1262,7 +1306,7 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
         readCode(document.getElementById("loadCode").value).then(function (s) { gpLoad = s; render(); if (view === "setup") { var d = document.querySelector("details"); if (d) d.open = true; } },
           function () { lmsg.textContent = "This code does not work. Check that you copied all of it."; });
         break;
-      case "loadYes": var wasTest = S.testDevice; S = upgrade(gpLoad); if (wasTest) S.testDevice = true; else delete S.testDevice; gpLoad = null; gpConfirm = false; save(); T = null; go(S.flightDone ? "map" : "intro"); break;
+      case "loadYes": var wasTest = S.testDevice; S = upgrade(gpLoad); if (wasTest) S.testDevice = true; else delete S.testDevice; gpLoad = null; gpConfirm = false; save(); T = null; go(startView()); break;
       case "loadNo": gpLoad = null; render(); if (view === "setup") { var d2 = document.querySelector("details"); if (d2) d2.open = true; } break;
       case "resetYes": var keep = { uid: S.uid, testDevice: S.testDevice, speed: S.speed, relaxed: S.relaxed, max: S.max, voice: S.voice, sound: S.sound, len: S.len }; S = freshState(); Object.assign(S, keep); save(); gpConfirm = false; T = null; go("setup"); break;
       case "copyLog":
@@ -1452,7 +1496,7 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
 
   // ---------- boot ----------
   S = load();
-  if (!S) { S = freshState(); view = "setup"; } else { upgrade(S); view = S.flightDone ? "map" : "intro"; }
+  if (!S) { S = freshState(); view = "setup"; } else { upgrade(S); view = startView(); }
   // sticky test device: ?test=1 marks it, ?test=0 clears it (a new visitor's mark is stored with the first save)
   if (/[?&]test=1(&|$)/.test(location.search)) { S.testDevice = true; if (S.savedAt) save(); }
   else if (/[?&]test=0(&|$)/.test(location.search) && S.testDevice) { delete S.testDevice; save(); }
