@@ -11,10 +11,10 @@
 <meta property="og:description" content="Send one link home: Times Galaxy is a free multiplication game for ages 8–9 with one 5-minute mission a day. No logins, no class codes, no pupil data. A note for parents to copy.">
 <meta property="og:url" content="https://timesgalaxy.app/for-teachers/">
 <meta property="og:site_name" content="Times Galaxy">
-<meta property="og:image" content="https://timesgalaxy.app/og-image.png">
+<meta property="og:image" content="https://timesgalaxy.app/share-homepage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zib the alien co-pilot next to the words Times Galaxy: master your times tables, 5 minutes a day.">
+<meta property="og:image:alt" content="Times Galaxy: A free times tables game, about 5 minutes a day. Zib, a green alien, cheers in front of an orange planet, and a pink rocket flies on the right.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1033">
 <meta name="color-scheme" content="dark">
@@ -32,14 +32,16 @@
       "description": "Send one link home: Times Galaxy is a free multiplication game for ages 8–9 with one 5-minute mission a day. No logins, no class codes, no pupil data. A note for parents to copy.",
       "inLanguage": "en-GB",
       "datePublished": "2026-10-17",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-31",
       "isPartOf": {
         "@id": "https://timesgalaxy.app/#website"
       },
       "publisher": {
-        "@id": "https://timesgalaxy.app/#org"
+        "@type": "Organization",
+        "@id": "https://timesgalaxy.app/#org",
+        "name": "Apps for Parents"
       },
-      "image": "https://timesgalaxy.app/og-image.png",
+      "image": "https://timesgalaxy.app/share-homepage.png",
       "mainEntityOfPage": "https://timesgalaxy.app/for-teachers/"
     },
     {
@@ -166,9 +168,9 @@ footer a { color: inherit; }
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> › For teachers</nav>
   <main>
     <h1>Times Galaxy for teachers: free times tables practice at home</h1>
-    <p class="muted">Last updated: 17 October 2026</p>
+    <p class="muted">Last updated: 31 December 2026</p>
     <p class="lead">Send one link home: timesgalaxy.app. Each child plays one 5-minute times tables mission a day in the web browser, until every multiplication fact up to 12 × 12 is quick and sure. There are no logins, no class codes and no pupil data to manage, and it is free, with no ads.</p>
-<div class="card play"><p>Try a mission yourself first: it takes about 5 minutes.</p><a class="btn" href="../play/">Play free</a></div>
+<div class="card play"><p>Try it yourself first: a short setup, the first flight, then a mission.</p><a class="btn" href="../play/">Play free</a></div>
 
     <h2 id="what">What do children do?</h2>
     <ul>
@@ -176,7 +178,7 @@ footer a { color: inherit; }
       <li>Then one mission a day, about 20 questions. New facts come with a dot picture and a <a href="../times-tables-tricks/">trick for each table</a>.</li>
       <li>Mistakes come back a few questions later; old facts come back on later days (1, 3, 7, 14 and 30 days).</li>
       <li>12 planets, one for each times table. A planet challenge (the whole table, no timer) opens the next one.</li>
-      <li>Every fact is asked both ways round (7 × 8 and 8 × 7), up to 10 × 10 or 12 × 12.</li>
+      <li>Facts are asked in either order (7 × 8 or 8 × 7), up to 10 × 10 or 12 × 12.</li>
     </ul>
 
     <h2 id="send">How do I send it home?</h2>
@@ -199,10 +201,10 @@ Open https://timesgalaxy.app/ on the device your child will use, set it up in on
     <p>Not yet. There is no teacher dashboard, because there are no accounts. Parents see every fact in a 12 × 12 grid (learned, mastered, hard) in the grown-ups area of the game. You can ask parents to look at it, or to tell you which facts are still hard.</p>
 
     <h2 id="mtc">Does it fit the multiplication tables check?</h2>
-    <p>Yes. It covers every fact up to 12 × 12, both ways round, and builds quick recall, which is what the <a href="../year-4-multiplication-tables-check/">Year 4 multiplication tables check</a> in England tests. On a keyboard, children type the answer and press Enter, as in the check. For US classes, it matches the Grade 3 goal of knowing all products of two one-digit numbers from memory.</p>
+    <p>Yes. It covers every fact up to 12 × 12, in either order, and practises recall, which is what the <a href="../year-4-multiplication-tables-check/">Year 4 multiplication tables check</a> in England tests. On a keyboard, children type the answer and press Enter, as in the check. For US classes, it matches the Grade 3 goal of knowing all products of two one-digit numbers from memory.</p>
 
     <h2 id="feedback">This is an early version</h2>
-    <p>We are a small team and we want to hear from teachers: what would help in class? Write to <a href="mailto:appsforparents@gmail.com">appsforparents@gmail.com</a>.</p>
+    <p>We want to hear from teachers: what would help in class? Write to <a href="mailto:appsforparents@gmail.com">appsforparents@gmail.com</a>.</p>
 
     <h2 id="faq">Questions</h2>
       <details><summary>Do pupils need a login or a class code?</summary><p>No. Children open timesgalaxy.app in the browser and play. There are no accounts, no logins and no class codes.</p></details>
@@ -231,6 +233,6 @@ document.getElementById("copyNote").addEventListener("click", function () {
   try { navigator.clipboard.writeText(box.value).then(function () { msg.textContent = "Copied. Paste it into your newsletter, email or class app."; }, select); } catch (e) { select(); }
 });
 </script>
-<script type="module" src="../landing-view.js" data-page="for-teachers"></script>
+<script type="module" src="../landing-view.js?v=2" data-page="for-teachers"></script>
 </body>
 </html>

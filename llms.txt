@@ -1,6 +1,6 @@
 # Times Galaxy (timesgalaxy.app)
 
-> Times Galaxy is a free daily times tables game (multiplication practice) for children aged 8–9 that runs in the web browser. The child is a pilot who flies through 12 planets, one for each times table, with Zib, a small alien co-pilot. One short mission a day (about 5 minutes) teaches new facts with a dot picture and a trick, brings mistakes back, and reviews old facts on later days until every fact up to 12 × 12 is quick and sure. Free to play, no account, no ads; progress stays on the device.
+> Times Galaxy is a free times tables game (multiplication) for children aged 8–9. It runs in the web browser and is not an App Store app. The child is a pilot who flies through 12 planets, one for each times table from 1 to 12, with Zib, the alien co-pilot. There is one short mission a day, about 5 minutes. On a new planet, a new fact starts with a picture and a trick. After a wrong answer in a mission, the same fact usually comes back a few questions later, and facts also come back on later days. When the day's play is done, Zib sleeps until tomorrow. Free to play, no account, no ads; the child's name and answers stay on the device.
 
 Made by: Apps for Parents. Contact: appsforparents@gmail.com
 Website: https://timesgalaxy.app/
@@ -9,37 +9,37 @@ Price: free to play. No account, no ads.
 
 ## What it is
 
-- A daily 5-minute game to learn the times tables (multiplication facts) by heart, for Grade 3 / Year 4 (ages 8–9). Also for Grade 2 as a first start and Grades 4–5 to fill gaps and get faster.
+- A daily game to practise the times tables (multiplication facts), about 5 minutes a day, for ages 8–9: Year 4 in England, Grade 3 in the US. It can also be a first step for Year 3 (Grade 2), and a review for Years 5 and 6 (Grades 4 and 5).
 - 12 planets in this order, from easy to hard: ×1, ×2, ×10, ×5, ×3, ×4, ×6, ×9, ×8, ×7, ×11, ×12. A 10 × 10 setting removes ×11 and ×12.
 - 7 × 8 and 8 × 7 count as one fact: 78 facts up to 12 × 12 (55 up to 10 × 10).
 - It opens in the browser on iPad, iPhone, Chromebook, Android and computers. Nothing to download, no sign-up.
 
 ## How it works
 
-1. First flight (about 2 minutes): Zib asks the two hardest facts of each times table. Tables the child already knows light up at once and give their rockets.
-2. One mission a day: about 20 questions. 3 new facts per mission to start (up to 5 when new facts go well), each with a "New fact" card: a dot picture that shows the trick (for example 6 × 9 as 5 rows of 9 plus 1 row) and the answer. Wrong answers come back about 4 questions later; the mission never gets longer than shown. Reviews of earlier facts come on later days (1, 3, 7, 14, then 30 days).
-3. Planet challenge: when every fact of a planet has been answered correctly once, the challenge comes the next day: the whole table once, no timer, second tries at the end.
-4. Galaxy explored: after all 12 planets, a certificate, then a short daily patrol keeps the facts fresh.
+1. First flight (day one): Zib asks up to two hard facts from each times table and stops early after three tables in a row that the child does not seem to know. Tables the child seems to know count as explored at once and earn their rockets; their facts still come back as reviews.
+2. One mission a day: about 20 questions, with at most 3 new facts to start (up to 5 when new facts go well). On a new planet, a new fact starts with a picture and a trick (for example 6 × 9 as 5 rows of 9 plus 1 row). A wrong answer shows the right one and how to get it, and the same fact usually comes back a few questions later; the mission never gets longer than shown. Facts also come back on later days, in either order (7 × 8 or 8 × 7). After quick, right answers the gap between reviews grows: 1, 3, 7, 14, then 30 days.
+3. Planet challenge: when the child has worked through all the facts on a planet, its challenge opens the next day. It asks the whole times table, with no timer and second tries at the end. Pass it, and the planet is explored.
+4. Galaxy explored: after the last planet there is a certificate, and then a daily patrol that reviews the facts.
 
 ## Key features
 
-- A day stays under about 28 answers: one mission, plus an 8-question bonus on short days. Then Zib goes to sleep.
+- A normal day has about 28 answers at most: one mission of about 20 questions, plus an 8-question bonus on most days. The first day and planet challenge days can be different. Then Zib goes to sleep.
 - Mastered means quick and correct on different days (3 days for hard facts, 1 day for ×1, ×2 and ×10 facts). The speed goal adapts to the child; a relaxed mode has no speed goal.
 - Rewards: rockets for planets, ranks (Cadet, Pilot, Captain, Commander), crystals to buy ship paints and outfits for Zib, a daily streak with one day off allowed.
-- Zib reads lines aloud with the device's own voice; a setting reads every question aloud for younger children.
-- Grown-ups area (press and hold the lock): every fact in a 12 × 12 grid (learned, mastered, hard), settings, a save code for backup, the answer log as CSV.
+- Zib reads lines aloud, with an English voice that runs on the device if there is one; a setting reads every question aloud for younger children.
+- Grown-ups area (press and hold the lock on the map): which facts were hard, how often the child got each one right and the average answer time; a 12 × 12 grid with every fact; settings; a save code for backup; the answer log as CSV.
 - Works offline after the first visit and can be added to the Home Screen.
-- Good practice for the Year 4 multiplication tables check (MTC) in England.
+- Covers the tables in the Year 4 multiplication tables check (MTC) in England; it is not a copy of the check.
 
 ## Privacy
 
-- The child's first name, answers and progress are stored only on the device, in the browser's storage. Nothing is uploaded.
+- The child's first name, answers and progress are stored only on the device, in the browser's storage. None of these is uploaded.
 - No account, no cookies, no ads. The game counts anonymous events (for example "mission finished") with TelemetryDeck: fixed event names and counts, a random device code that is hashed, never the child's name or answers.
-- Zib's voice uses a voice that runs on the device; if there is none, the child's name is not spoken.
+- Zib speaks with an English voice that runs on the device. If there is none, the browser's standard voice speaks. It may be an online voice, so the spoken words may be sent to its speech service; Zib then says "pilot" instead of the child's name.
 
 ## Pages
 
-- [Times Galaxy](https://timesgalaxy.app/): what the game is, how it works, for parents, for teachers, FAQ.
+- [Times Galaxy](https://timesgalaxy.app/): what the game is, how a day works in four steps, what grown-ups see, what happens after a wrong answer, the planet challenge, rockets and crystals, 8 questions and answers, and links to the guides.
 - [Play](https://timesgalaxy.app/play/): the game itself.
 - [For parents](https://timesgalaxy.app/parents/): how to start, the grown-ups area, how to keep progress safe (Home Screen, save code), the settings, feedback, a link to send to a friend.
 - [Privacy](https://timesgalaxy.app/privacy/): what is saved on the device and what is never sent.
@@ -50,11 +50,14 @@ Price: free to play. No account, no ads.
 
 ## FAQ
 
-- Is it free? Yes. It is free to play, with no ads and no account.
-- Which ages? Mainly 8–9 (Grade 3 / Year 4); also Grade 2 and Grades 4–5.
-- How long each day? About 5 minutes: one mission of about 20 questions.
-- Where is progress saved? Only in that browser on that device. A save code in the grown-ups area is the backup and moves progress to another device.
-- Is there an iPhone or iPad app? Not yet. Times Galaxy is a web app that works in Safari on iPhone and iPad.
+- Is Times Galaxy free? Yes. Times Galaxy is free to play, with no ads and no account.
+- Do I need to install an app or log in? No. Times Galaxy runs in the web browser at timesgalaxy.app, on an iPad, Chromebook, phone or computer. It is not an App Store app. You don't need to log in or give an email address. A grown-up does a short setup first, then the child plays. After the first visit, the game also works offline.
+- Which ages is it for? Mainly children aged 8 to 9: Year 4 in England, Grade 3 in the US. It can also be a first step for Year 3 (Grade 2), and a review for Years 5 and 6 (Grades 4 and 5).
+- How long does it take each day? About 5 minutes. There is one mission a day, about 20 questions. On most days, Zib offers a bonus of 8 questions after it. The bonus is optional, but Zib stays awake until it is done. On a day without a bonus, Zib goes to sleep after the mission. Then there is no more to play until tomorrow. The first day and the days with a planet challenge are a little different.
+- Is there a timer? There is no countdown on the screen, and the planet challenge has no timer. The game still measures the time: quick answers earn a bonus in missions and count towards gold, the top level for a planet. In the challenge, time does not decide whether the planet is passed. A grown-up can turn on relaxed mode, which has no speed goal.
+- Where is my child's progress saved? Only in this browser, on this device. In the grown-ups area you can copy a save code and use it to move the progress to another device. The code is a copy, so make a new one from time to time. Clearing the browser data deletes the progress. On iPhone and iPad, add the game to the Home Screen before the first flight, because Safari may delete a website's data after 7 days without a visit. If your child has already played in Safari, use the save code to move the progress to the Home Screen version. Each browser holds the progress of one child.
+- Is my child's data safe? Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere. Details are on the privacy page.
+- Can my child choose one times table? No. The game chooses the order. On day one, a short check called the first flight shows which tables your child seems to know. Those tables count as explored, but their facts still come back as reviews. A grown-up can set the tables up to 10 or up to 12.
 
 ## Related tools by the same maker
 

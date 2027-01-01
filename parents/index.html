@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>For parents – Times Galaxy</title>
-<meta name="description" content="How Times Galaxy works for parents: set up in one minute, the grown-ups area, how to keep progress safe, the settings, and how to send us feedback.">
+<meta name="description" content="How Times Galaxy works for parents: the setup, the grown-ups area, how to keep progress safe, the settings, and how to send us feedback.">
 <link rel="canonical" href="https://timesgalaxy.app/parents/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="For parents – Times Galaxy">
+<meta property="og:description" content="How Times Galaxy works for parents: the setup, the grown-ups area, how to keep progress safe, the settings, and how to send us feedback.">
+<meta property="og:url" content="https://timesgalaxy.app/parents/">
+<meta property="og:site_name" content="Times Galaxy">
+<meta property="og:image" content="https://timesgalaxy.app/share-homepage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Times Galaxy: A free times tables game, about 5 minutes a day. Zib, a green alien, cheers in front of an orange planet, and a pink rocket flies on the right.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1033">
 <meta name="color-scheme" content="dark">
 <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
@@ -55,7 +65,7 @@ footer a { color: inherit; }
     </ol>
 
     <h2>The grown-ups area</h2>
-    <p>On the game screens, <strong>press and hold the lock</strong> at the top for about 1.5 seconds (on a keyboard: tab to the lock and hold Enter). Children rarely find it by chance. Inside you see:</p>
+    <p>On the game screens, <strong>press and hold the lock</strong> at the top for about 1.5 seconds (on a keyboard: tab to the lock and hold Enter). Inside you see:</p>
     <ul>
       <li>every fact in a 12 × 12 grid: learned, mastered, or not yet;</li>
       <li>the facts that were hard, with how often they were right and how fast;</li>
@@ -74,7 +84,7 @@ footer a { color: inherit; }
     <h2>The settings</h2>
     <ul>
       <li><strong>Speed goal:</strong> how fast an answer must be to count as “mastered”. It starts at the goal you choose (6 s for Grade 2, 4 s for Grade 3, 3 s for Grades 4–5) and adapts to your child.</li>
-      <li><strong>Relaxed mode:</strong> no speed goal at all; facts count as mastered when they are right on different days.</li>
+      <li><strong>Relaxed mode:</strong> no speed goal at all; facts count as mastered when they are right on 3 different days (1 day for ×1, ×2 and ×10).</li>
       <li><strong>Tables up to 10 × 10 or 12 × 12:</strong> 10 × 10 leaves out planets ×11 and ×12.</li>
       <li><strong>Zib speaks / reads the questions aloud:</strong> Zib's voice, and for younger children every question read aloud.</li>
       <li><strong>Questions in the daily mission:</strong> 20 is the default.</li>
@@ -114,6 +124,6 @@ document.getElementById("copyLink").addEventListener("click", function () {
   try { navigator.clipboard.writeText(box.value).then(function () { msg.textContent = "Copied. Paste it into a message or an email."; }, select); } catch (e) { select(); }
 });
 </script>
-<script type="module" src="../landing-view.js" data-page="parents"></script>
+<script type="module" src="../landing-view.js?v=2" data-page="parents"></script>
 </body>
 </html>

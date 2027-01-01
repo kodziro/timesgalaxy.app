@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Times Galaxy – free times tables game (multiplication practice)</title>
-<meta name="description" content="Master your times tables, 5 minutes a day. A free space game for children aged 8–9: one short multiplication mission a day, 12 planets, one for each times table. No account, no ads.">
+<title>Times Galaxy – free times tables game, no ads, no login</title>
+<meta name="description" content="A free times tables game for children aged 8–9: one short multiplication mission a day, about 5 minutes. No ads, no login. Plays in the browser.">
 <link rel="canonical" href="https://timesgalaxy.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Times Galaxy – master your times tables, 5 minutes a day">
-<meta property="og:description" content="A free space game for times tables and multiplication practice. One short mission a day. No account, no ads.">
+<meta property="og:title" content="Times Galaxy – a free times tables game, about 5 minutes a day">
+<meta property="og:description" content="One short multiplication mission a day for children aged 8–9. Free to play, no account, no ads. Opens in the browser.">
 <meta property="og:url" content="https://timesgalaxy.app/">
 <meta property="og:site_name" content="Times Galaxy">
-<meta property="og:image" content="https://timesgalaxy.app/og-image.png">
+<meta property="og:image" content="https://timesgalaxy.app/share-homepage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zib the alien co-pilot next to the words Times Galaxy: master your times tables, 5 minutes a day.">
+<meta property="og:image:alt" content="Times Galaxy: A free times tables game, about 5 minutes a day. Zib, a green alien, cheers in front of an orange planet, and a pink rocket flies on the right.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1033">
 <meta name="color-scheme" content="dark">
@@ -23,27 +23,53 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- The FAQ data has the same words as the visible questions and answers. Change both together. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "@id": "https://timesgalaxy.app/#website", "name": "Times Galaxy", "url": "https://timesgalaxy.app/", "inLanguage": "en", "publisher": { "@id": "https://timesgalaxy.app/#org" } },
+    { "@type": "WebSite", "@id": "https://timesgalaxy.app/#website", "name": "Times Galaxy", "alternateName": "timesgalaxy.app", "url": "https://timesgalaxy.app/", "inLanguage": "en", "publisher": { "@id": "https://timesgalaxy.app/#org" } },
     { "@type": "Organization", "@id": "https://timesgalaxy.app/#org", "name": "Apps for Parents", "email": "appsforparents@gmail.com",
       "sameAs": ["https://first-then.app", "https://visual-schedule.app", "https://token-board.app", "https://kidstimer.app"] },
     { "@type": "WebApplication", "@id": "https://timesgalaxy.app/#app", "name": "Times Galaxy", "url": "https://timesgalaxy.app/play/",
-      "description": "A daily 5-minute times tables game for children aged 8–9. Free to play in the web browser.",
+      "description": "Times Galaxy is a free times tables game for children aged 8–9, about 5 minutes a day. It runs in the web browser at timesgalaxy.app. It is not an App Store app.",
       "applicationCategory": "EducationalApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript and a modern web browser.",
       "inLanguage": "en", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "audience": { "@type": "EducationalAudience", "educationalRole": "student", "audienceType": "Children aged 8 to 9" },
-      "image": "https://timesgalaxy.app/og-image.png", "screenshot": ["https://timesgalaxy.app/img/galaxy-map.png", "https://timesgalaxy.app/img/new-fact.png", "https://timesgalaxy.app/img/mission-complete.png"],
-      "featureList": ["One mission a day, about 20 questions", "12 planets, one for each times table up to 12 × 12", "New facts with a dot picture and a trick", "Mistakes come back later; old facts are reviewed on later days", "Planet challenge: the whole table, no timer", "Grown-ups area with every fact: learned, mastered, hard", "No account, no ads, works offline after the first visit"],
+      "image": "https://timesgalaxy.app/share-homepage.png",
+      "screenshot": [
+        "https://timesgalaxy.app/img/question-7x6-wide.webp",
+        "https://timesgalaxy.app/img/first-flight-4x7.webp",
+        "https://timesgalaxy.app/img/planet-map.webp",
+        "https://timesgalaxy.app/img/new-fact-6x9.webp",
+        "https://timesgalaxy.app/img/zib-asleep.webp",
+        "https://timesgalaxy.app/img/hard-facts-list.webp",
+        "https://timesgalaxy.app/img/wrong-answer-8x6.webp",
+        "https://timesgalaxy.app/img/planet-challenge.webp",
+        "https://timesgalaxy.app/img/rocket-hangar.webp"
+      ],
+      "featureList": [
+        "One mission a day, about 20 questions",
+        "12 planets, one for each times table from 1 to 12",
+        "On a new planet, a new fact starts with a picture and a trick",
+        "In a mission, a wrong answer shows the right one and how to get it",
+        "After a wrong answer in a mission, the same fact usually comes back a few questions later",
+        "Facts also come back on later days",
+        "Planet challenge: the whole times table, no timer",
+        "Grown-ups area: which facts were hard, and a grid with every fact",
+        "No account, no ads",
+        "Works offline after the first visit"
+      ],
       "publisher": { "@id": "https://timesgalaxy.app/#org" } },
     { "@type": "FAQPage", "@id": "https://timesgalaxy.app/#faq", "mainEntity": [
-      { "@type": "Question", "name": "Is Times Galaxy free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is free to play, with no ads and no account." } },
-      { "@type": "Question", "name": "Which ages is it for?", "acceptedAnswer": { "@type": "Answer", "text": "Mainly children aged 8–9 (Grade 3 in the US, Year 4 in the UK). It also works for Grade 2 as a first start, and for Grades 4–5 to fill gaps and get faster." } },
-      { "@type": "Question", "name": "How long does it take each day?", "acceptedAnswer": { "@type": "Answer", "text": "About 5 minutes. There is one mission a day, about 20 questions, and an 8-question bonus on short days. Then Zib goes to sleep until tomorrow." } },
-      { "@type": "Question", "name": "Where is my child's progress saved?", "acceptedAnswer": { "@type": "Answer", "text": "Only in this browser, on this device. In the grown-ups area you can copy a save code as a backup and load it on another device. On iPhone and iPad, add the game to the Home Screen so Safari keeps the progress." } },
-      { "@type": "Question", "name": "Is my child's data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere." } }
+      { "@type": "Question", "name": "Is Times Galaxy free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Times Galaxy is free to play, with no ads and no account." } },
+      { "@type": "Question", "name": "Do I need to install an app or log in?", "acceptedAnswer": { "@type": "Answer", "text": "No. Times Galaxy runs in the web browser at timesgalaxy.app, on an iPad, Chromebook, phone or computer. It is not an App Store app. You don't need to log in or give an email address. A grown-up does a short setup first, then the child plays. After the first visit, the game also works offline." } },
+      { "@type": "Question", "name": "Which ages is it for?", "acceptedAnswer": { "@type": "Answer", "text": "Mainly children aged 8 to 9: Year 4 in England, Grade 3 in the US. It can also be a first step for Year 3 (Grade 2), and a review for Years 5 and 6 (Grades 4 and 5)." } },
+      { "@type": "Question", "name": "How long does it take each day?", "acceptedAnswer": { "@type": "Answer", "text": "About 5 minutes. There is one mission a day, about 20 questions. On most days, Zib offers a bonus of 8 questions after it. The bonus is optional, but Zib stays awake until it is done. On a day without a bonus, Zib goes to sleep after the mission. Then there is no more to play until tomorrow. The first day and the days with a planet challenge are a little different." } },
+      { "@type": "Question", "name": "Is there a timer?", "acceptedAnswer": { "@type": "Answer", "text": "There is no countdown on the screen, and the planet challenge has no timer. The game still measures the time: quick answers earn a bonus in missions and count towards gold, the top level for a planet. In the challenge, time does not decide whether the planet is passed. A grown-up can turn on relaxed mode, which has no speed goal." } },
+      { "@type": "Question", "name": "Where is my child's progress saved?", "acceptedAnswer": { "@type": "Answer", "text": "Only in this browser, on this device. In the grown-ups area you can copy a save code and use it to move the progress to another device. The code is a copy, so make a new one from time to time. Clearing the browser data deletes the progress. On iPhone and iPad, add the game to the Home Screen before the first flight, because Safari may delete a website's data after 7 days without a visit. If your child has already played in Safari, use the save code to move the progress to the Home Screen version. Each browser holds the progress of one child." } },
+      { "@type": "Question", "name": "Is my child's data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere. Details are on the privacy page." } },
+      { "@type": "Question", "name": "Can my child choose one times table?", "acceptedAnswer": { "@type": "Answer", "text": "No. The game chooses the order. On day one, a short check called the first flight shows which tables your child seems to know. Those tables count as explored, but their facts still come back as reviews. A grown-up can set the tables up to 10 or up to 12." } }
     ] }
   ]
 }
@@ -53,183 +79,595 @@
 @font-face { font-family: "Lilita One"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/lilita-one-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Nunito"; font-style: normal; font-weight: 200 1000; font-display: swap; src: url("fonts/nunito-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Nunito"; font-style: normal; font-weight: 200 1000; font-display: swap; src: url("fonts/nunito-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* ===== brand: colours, fonts, sizes ===== */
 :root {
-  --space: #0B1033; --deep: #1A2259; --panel: #141B48; --line: #3A4590;
-  --ink: #FFFFFF; --muted: #A9B3E8; --soft: #C9CFF2;
-  --cyan: #3DE0FF; --pink: #FF4FD8; --lime: #B8FF3D; --amber: #FFB547; --violet: #9B7BFF;
+  --space: #0B1033; --panel: #141B48; --deep: #1A2259; --line: #3A4590;
+  --ink: #FFFFFF; --soft: #C9CFF2; --muted: #A9B3E8;
+  --cyan: #3DE0FF; --lime: #B8FF3D; --amber: #FFB547; --pink: #FF4FD8; --violet: #9B7BFF;
+  --paper: #F3F5FF; --paper-surface: #FFFFFF; --paper-line: #D5DAF2;
+  --paper-ink: #0B1033; --paper-muted: #3D4680; --paper-link: #2A3BB0;
   --display: "Lilita One", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
   --body: "Nunito", ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --fs-display: clamp(38px, 9vw, 64px); --fs-h2: clamp(28px, 6vw, 40px); --fs-h3: 22px;
+  --fs-lede: 20px; --fs-body: 18px; --fs-label: 15px; --fs-small: 15px; --fs-button: 26px;
+  --lh-display: 1.08; --lh-body: 1.5; --ls-display: 0.5px;
+  --r-sm: 10px; --r-md: 18px; --r-button: 20px; --r-lg: 22px; --r-picture: 24px; --r-full: 999px;
+  --s-xs: 4px; --s-sm: 8px; --s-md: 12px; --s-lg: 18px; --s-xl: 28px; --s-section: 40px;
+  --wrap: 980px;
   color-scheme: dark;
 }
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0; background-color: var(--space); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.5; font-weight: 600;
-  background-image:
-    radial-gradient(2px 2px at 8% 12%, #ffffffaa 50%, transparent 51%), radial-gradient(2px 2px at 82% 8%, #ffffff88 50%, transparent 51%),
-    radial-gradient(3px 3px at 64% 30%, #ffffff66 50%, transparent 51%), radial-gradient(2px 2px at 22% 48%, #ffffff77 50%, transparent 51%),
-    radial-gradient(2px 2px at 92% 58%, #ffffff88 50%, transparent 51%), radial-gradient(3px 3px at 12% 80%, #ffffff55 50%, transparent 51%);
-  background-attachment: fixed;
-}
-a { color: var(--cyan); }
-a:focus-visible, summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
-.wrap { max-width: 980px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 16px) 16px 0; }
-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.logo { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 24px; letter-spacing: 0.5px; }
-.logo img { width: 40px; height: 40px; border-radius: 10px; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-.chips span, .chips a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; background: var(--panel); border: 2px solid var(--line); color: var(--soft); font-weight: 800; font-size: 15px; text-decoration: none; }
-.chips a { color: var(--cyan); border-color: var(--cyan); }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; letter-spacing: 0.5px; line-height: 1.08; margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(38px, 9vw, 64px); }
-h2 { font-size: clamp(28px, 6vw, 40px); margin-bottom: 14px; }
-h3 { font-size: 22px; margin-bottom: 6px; }
-p { margin: 0 0 10px; }
-.muted { color: var(--muted); }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: center; padding: 28px 0 8px; }
-.hero .lead { font-size: 20px; color: var(--soft); margin-top: 14px; }
-.zib { width: min(200px, 48vw); height: auto; display: block; margin: 0 auto; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 0 34px; border-radius: 20px; background: var(--cyan); color: var(--space); font-family: var(--display); font-size: 26px; letter-spacing: 0.5px; text-decoration: none; box-shadow: 0 0 22px #3DE0FF66; }
-.btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 22px; }
-.cta .small { font-size: 15px; color: var(--muted); }
-.planets { display: flex; justify-content: center; gap: 4px; margin: 6px 0 0; }
-.planets svg { width: 52px; height: 52px; }
-section { padding: 34px 0 6px; }
-.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px; margin: 0 -2px; }
-.shots figure { margin: 0; flex: 0 0 auto; width: min(230px, 62vw); scroll-snap-align: start; }
-.shots img { display: block; width: 100%; height: auto; border-radius: 24px; border: 2px solid var(--line); background: var(--panel); }
-.shots figcaption { font-size: 15px; color: var(--soft); margin-top: 8px; }
-.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; counter-reset: step; }
-.card { background: var(--panel); border: 2px solid var(--line); border-radius: 22px; padding: 18px; }
-.steps li { counter-increment: step; position: relative; padding-left: 64px; }
-.steps li::before { content: counter(step); position: absolute; left: 16px; top: 16px; width: 36px; height: 36px; border-radius: 999px; background: var(--cyan); color: var(--space); font-family: var(--display); font-size: 22px; display: flex; align-items: center; justify-content: center; }
-.steps p { color: var(--soft); margin: 0; }
-.two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
-.ticks { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; color: var(--soft); }
-.ticks li { padding-left: 30px; position: relative; }
-.ticks li::before { content: ""; position: absolute; left: 4px; top: 8px; width: 14px; height: 8px; border-left: 3px solid var(--lime); border-bottom: 3px solid var(--lime); transform: rotate(-45deg); }
-.guides { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
-.guides a { display: block; background: var(--panel); border: 2px solid var(--line); border-radius: 18px; padding: 14px 18px; color: var(--cyan); text-decoration: none; font-weight: 900; }
-.guides small { display: block; color: var(--muted); font-weight: 600; font-size: 16px; }
-@media (min-width: 720px) { .guides { grid-template-columns: 1fr 1fr; } }
-details { background: var(--panel); border: 2px solid var(--line); border-radius: 18px; padding: 14px 18px; }
-details + details { margin-top: 10px; }
-summary { cursor: pointer; font-weight: 900; font-size: 19px; }
-details p { color: var(--soft); margin: 10px 0 0; }
-.end { text-align: center; padding: 40px 0 10px; }
-footer { color: var(--muted); font-size: 15px; text-align: center; border-top: 2px solid var(--line); margin-top: 36px; padding: 20px 0 calc(env(safe-area-inset-bottom) + 30px); }
-footer a { color: inherit; }
+
+/* ===== base: what all sections share. Each selector starts with .lp ===== */
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+.lp { --side: 16px; --wrap: 1160px; margin: 0; overflow-x: hidden; background: var(--space); color: var(--ink); font: 600 var(--fs-body)/var(--lh-body) var(--body); }
+.lp *, .lp *::before, .lp *::after { box-sizing: border-box; }
+.lp main { overflow-x: clip; } /* cuts the art at the edge of the screen, not at the bottom of a section */
+.lp .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: var(--side); padding-right: var(--side); }
+.lp h1, .lp h2, .lp h3 { margin: 0; font-family: var(--display); font-weight: 400; line-height: var(--lh-display); letter-spacing: var(--ls-display); text-wrap: balance; }
+.lp h1 { font-size: clamp(38px, 9vw, 60px); }
+.lp h2 { font-size: var(--fs-h2); }
+.lp h3 { font-size: var(--fs-h3); }
+.lp a { color: var(--cyan); }
+.lp a:focus-visible, .lp summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
+.lp .keep { white-space: nowrap; }
+.lp .label { margin: 0; color: var(--cyan); font-weight: 800; font-size: var(--fs-label); }
+.lp .lead { margin: 0; color: var(--soft); font-size: 18px; line-height: 1.4; }
+.lp .small { margin: 0; color: var(--muted); font-size: var(--fs-small); line-height: 1.4; }
+.lp .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 0 34px; border-radius: var(--r-button); background: var(--cyan); color: var(--space); font: 400 var(--fs-button)/1 var(--display); letter-spacing: var(--ls-display); text-decoration: none; white-space: nowrap; box-shadow: 0 0 22px #3DE0FF66; }
+.lp .btn-nav { min-height: 46px; padding: 0 18px; font-size: 18px; box-shadow: none; }
+.lp .btn:focus-visible { outline-color: var(--ink); border-radius: var(--r-button); }
+.lp .textlink { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; }
+.lp .picture { display: block; border: 4px solid var(--soft); border-radius: var(--r-picture); overflow: hidden; background: var(--space); }
+.lp .picture img { display: block; width: 100%; height: auto; }
+.lp .ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; color: var(--soft); }
+.lp .ticks li { position: relative; padding-left: 30px; text-wrap: balance; }
+.lp .ticks li::before { content: ""; position: absolute; left: 4px; top: 8px; width: 14px; height: 8px; border-left: 3px solid var(--lime); border-bottom: 3px solid var(--lime); transform: rotate(-45deg); }
+.lp .stars { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.lp .stars .w { display: none; } /* stars stand only in the outer margins, never behind or next to text: a dot next to a word looks like a full stop */
 @media (min-width: 720px) {
-  .hero { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); padding-top: 44px; }
-  .zib { width: 240px; }
-  .shots { overflow: visible; justify-content: center; }
-  .shots figure { width: 230px; }
-  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lp { --side: 32px; --wrap: 1192px; } /* the content is at most 1128px wide, as with 16px in 1160px */
+  .lp .lead { font-size: var(--fs-lede); }
+}
+@media (min-width: 1400px) { .lp .stars .w { display: block; } }
+@media (hover: hover) { .lp .btn:hover { background: color-mix(in srgb, var(--cyan) 80%, var(--ink)); } }
+
+/* ===== movement: two effects, each plays once. Only the script at the end of the page sets .wait, and only on a part that is
+   still below the screen. Without script, with reduced motion and in print nothing is hidden. "translate" leaves the transform alone ===== */
+@media screen and (prefers-reduced-motion: no-preference) {
+  #final-cta .land.wait .zib { opacity: 0; translate: 0 24px; }
+  #final-cta .land.come .zib { transition: opacity .6s ease-out .15s, translate .6s ease-out .15s; }
+}
+@media screen and (prefers-reduced-motion: no-preference) and (min-width: 1200px) { /* the four steps, only where they stand in one row */
+  #how-it-works .n2 { --turn: 1; } #how-it-works .n3 { --turn: 2; } #how-it-works .n4 { --turn: 3; }
+  #how-it-works .wait :is(.num, h3, p, .shot) { opacity: 0; translate: 0 12px; }
+  #how-it-works .come :is(.num, h3, p, .shot) { transition: opacity .4s ease-out, translate .4s ease-out; transition-delay: calc(.15s + var(--turn, 0) * .08s); }
+}
+
+/* ===== nav: sticky at all widths ===== */
+#nav { position: sticky; top: 0; z-index: 5; background: var(--space); padding-top: env(safe-area-inset-top); box-shadow: 0 2px 0 var(--line); }
+#nav nav { display: flex; align-items: center; gap: 24px; height: 56px; }
+#nav .nav-logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-right: auto; color: var(--ink); text-decoration: none; font: 400 24px/1 var(--display); letter-spacing: var(--ls-display); white-space: nowrap; }
+#nav .nav-logo svg { overflow: visible; }
+#nav .nav-link { display: none; padding: 10px 0; color: var(--soft); font-weight: 800; font-size: 16px; text-decoration: none; }
+#nav .nav-link:hover { text-decoration: underline; }
+@media (max-width: 364px) { #nav nav { gap: 12px; } #nav .nav-logo { gap: 8px; font-size: 19px; } #nav .nav-logo svg { width: 36px; height: 36px; } }
+@media (min-width: 720px) { #nav nav { height: 66px; } #nav .nav-link { display: block; white-space: nowrap; } }
+@media (min-width: 720px) and (max-width: 767px) { #nav nav { gap: 16px; } }
+
+/* ===== hero ===== */
+#hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); padding-top: 6px; padding-bottom: 24px; }
+#hero .wrap > :not(.hero-visual) { position: relative; z-index: 2; }
+#hero h1 { margin-top: 4px; }
+#hero .lead { margin-top: 6px; }
+#hero .hero-cta { display: grid; gap: 6px; margin-top: 12px; }
+/* The planet hangs on the lower right corner of the picture. --r = its radius, --cx and --cy = its centre, from that corner.
+   The path starts at the left end of the ring, so it moves with the planet. */
+#hero .hero-visual { --r: 104px; --cx: -6px; --cy: -44px; position: relative; margin-top: 10px; width: calc(100% - 28px); }
+#hero .picture { position: relative; z-index: 1; }
+#hero .hero-planet { position: absolute; width: calc(var(--r) * 3.3); left: calc(100% + var(--cx)); top: calc(100% + var(--cy)); transform: translate(-50%, -50%); pointer-events: none; }
+#hero .hero-path { display: none; position: absolute; right: calc(var(--r) * 1.53 - var(--cx)); width: calc(min(100vw, var(--wrap)) - 2 * var(--side) - var(--r) * 1.53 + var(--cx)); overflow: visible; pointer-events: none; }
+#hero .ticks { margin-top: 36px; max-width: 335px; }
+#hero .hero-second { margin: 7px 0 0; }
+@media (max-width: 1199px) { #hero .lead { text-wrap: pretty; } } /* "tomorrow." does not stand alone */
+@media (max-width: 359px) { #hero h1 { text-wrap: wrap; } } /* balanced lines leave "tables" alone in a line here */
+@media (max-width: 359px) { #hero .hero-visual { --r: 84px; } } /* the planet stays clear of the first line of the list */
+@media (max-width: 344px) { #hero h1 { font-size: 35px; } } /* three lines, not four */
+@media (min-width: 720px) {
+  #hero .wrap { grid-template-columns: minmax(0, 1fr) min(400px, 50vw); column-gap: 32px; grid-template-rows: auto auto auto auto auto auto 1fr; padding-top: 26px; padding-bottom: 140px; }
+  #hero .wrap > * { grid-column: 1; }
+  #hero .wrap > .label, #hero .wrap > h1 { grid-column: 1 / -1; }
+  #hero h1 { margin-top: 6px; font-size: 56px; }
+  #hero .lead { margin-top: 24px; }
+  #hero .hero-cta { gap: 8px; margin-top: 22px; justify-items: start; }
+  #hero .ticks { margin-top: 24px; max-width: none; }
+  #hero .hero-visual { --r: 165px; --cx: -40px; --cy: 0px; grid-column: 2; grid-row: 3 / -1; align-self: start; width: auto; margin-top: 28px; }
+  #hero .hero-path.low { display: block; height: 110px; top: calc(100% + var(--cy) + var(--r) * .395 - 30px); }
+}
+@media (min-width: 720px) and (max-width: 767px) { #hero .hero-visual { margin-top: 52px; } } /* keeps the path below the teachers link */
+@media (min-width: 900px) and (max-width: 1239px) { /* iPad on its side: the whole picture stays on the first screen */
+  #hero .wrap { grid-template-columns: minmax(0, 1fr) 384px; column-gap: 40px; }
+  #hero h1 { font-size: 48px; }
+}
+@media (min-width: 1240px) {
+  #hero .wrap { grid-template-columns: minmax(0, 1fr) 460px; column-gap: 64px; padding-bottom: 126px; }
+  #hero h1 { font-size: 54px; white-space: nowrap; }
+  #hero .hero-visual { --r: 215px; --cx: 10px; --cy: -50px; }
+  #hero .hero-path.low { display: none; }
+  #hero .hero-path.wide { display: block; height: 260px; top: calc(100% + var(--cy) + var(--r) * .395 - 170px); }
+}
+@media (min-width: 1240px) and (min-height: 860px) { #hero .wrap { grid-template-columns: minmax(0, 1fr) 480px; column-gap: 48px; } }
+
+/* ===== how-it-works: four stops on one flight path. --j = width of the row of pictures, wider than the text above it ===== */
+#how-it-works { --j: 100%; position: relative; padding-top: 40px; }
+#how-it-works .wrap { position: relative; }
+#how-it-works .fly, #how-it-works .rocket { position: absolute; overflow: visible; pointer-events: none; }
+#how-it-works .head .lead, #how-it-works .words p { text-wrap: pretty; }
+#how-it-works .head { position: relative; padding-bottom: 28px; }
+#how-it-works .head .lead { margin-top: 12px; }
+#how-it-works .touch { position: relative; }
+#how-it-works .journey { list-style: none; margin: 0; padding: 0; }
+#how-it-works .step { position: relative; padding: 0 0 36px 44px; }
+#how-it-works .step:last-child { padding-bottom: 0; }
+#how-it-works .words p { margin: 6px 0 0; color: var(--soft); line-height: 1.4; }
+#how-it-works .num { position: absolute; left: 0; top: -9px; width: 30px; color: var(--amber); font: 400 44px/1 var(--display); text-align: center; }
+#how-it-works .shot { position: relative; z-index: 1; max-width: 440px; margin-top: 12px; }
+#how-it-works .win { overflow: hidden; }
+#how-it-works .down { left: 10px; width: 10px; top: 42px; height: calc(100% - 58px); }
+#how-it-works .gutter, #how-it-works .land, #how-it-works .side, #how-it-works .back, #how-it-works .rocket { display: none; }
+#how-it-works .note { margin-top: 20px; padding-left: 44px; }
+@media (max-width: 719px) { /* the phone shows fewer rows of the same files */
+  #how-it-works .s1 .win { aspect-ratio: 780 / 683; } #how-it-works .s1 img { margin-top: calc(-244 / 780 * 100%); }
+  #how-it-works .s2 .win { aspect-ratio: 780 / 1130; } #how-it-works .s2 img { margin-top: calc(-5 / 780 * 100%); }
+  #how-it-works .s3 .win { aspect-ratio: 780 / 814; } #how-it-works .s3 img { margin-top: calc(-227 / 780 * 100%); }
+  #how-it-works .s4 .win { aspect-ratio: 780 / 192; } #how-it-works .s4 img { margin-top: calc(-921 / 780 * 100%); }
+}
+@media (min-width: 720px) {
+  #how-it-works { padding-top: 64px; }
+  #how-it-works .down { display: none; }
+  #how-it-works .head { max-width: 800px; padding-left: 64px; padding-bottom: 48px; }
+  #how-it-works .gutter { display: block; left: 9px; width: 10px; top: -60px; height: calc(100% + 54px); }
+  #how-it-works .journey { display: grid; grid-template-columns: 1fr 1fr; gap: 84px 40px; }
+  #how-it-works .step { display: flex; flex-direction: column; padding: 0; }
+  #how-it-works .words { display: contents; }
+  #how-it-works .num { position: static; width: auto; font-size: 72px; text-align: left; }
+  #how-it-works .step h3 { margin-top: 8px; }
+  #how-it-works .shot { order: 1; width: min(100%, 320px); }
+  #how-it-works .words p { order: 2; margin-top: 16px; max-width: 340px; }
+  #how-it-works .side { display: block; left: 58px; width: calc(100% - 34px); top: 6px; height: 64px; }
+  #how-it-works .n2 .side { display: none; }
+  #how-it-works .back { display: block; left: 14px; bottom: calc(100% + 6px); width: calc(200% - 20px); height: 56px; }
+  #how-it-works .note { margin-top: 32px; padding-left: 0; }
+}
+@media (min-width: 720px) and (max-width: 799px) { /* the hero path ends a little higher here: the line starts higher to meet it */
+  #how-it-works .gutter { --up: max(12px, (767px - 100vw) * .95); left: 5px; top: calc(-60px - var(--up)); height: calc(100% + 54px + var(--up)); }
+}
+@media (min-width: 1000px) and (max-width: 1199px) { /* two columns: picture left, number, title and text at its right */
+  #how-it-works .journey { gap: 48px 32px; }
+  #how-it-works .step { display: grid; grid-template-columns: 250px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 20px; }
+  #how-it-works .shot { grid-column: 1; grid-row: 1 / 3; align-self: start; width: 250px; margin-top: 0; }
+  #how-it-works .num { grid-column: 2; grid-row: 1; }
+  #how-it-works .words { display: block; grid-column: 2; grid-row: 2; }
+  #how-it-works .words p { margin-top: 8px; }
+  #how-it-works .side { left: 322px; width: calc(100% - 302px); top: 14px; height: 40px; } /* from the number to the next picture */
+  #how-it-works .back { display: none; }
+}
+@media (min-width: 1200px) { /* from here four pictures of 270 px or more fit in one row */
+  #how-it-works { --j: min(100vw - 64px, 1240px); --gap: 18px; }
+  #how-it-works .gutter { left: 16px; top: -64px; height: calc(100% + 12px); }
+  #how-it-works .gutter path { stroke-dasharray: 1 15.9; } /* the dots end where the next path starts */
+  #how-it-works .land { --from: calc((100% - var(--j)) / 2 + 14px); display: block; left: var(--from); width: calc(21px - var(--from)); bottom: 6px; height: 46px; }
+  #how-it-works .journey { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); width: var(--j); margin-left: calc((100% - var(--j)) / 2); }
+  #how-it-works .n2, #how-it-works .n4 { padding-top: 56px; }
+  #how-it-works .shot { width: 100%; }
+  #how-it-works .back { display: none; }
+  #how-it-works .side, #how-it-works .n2 .side { display: block; left: 58px; top: 22px; width: calc(100% + var(--gap) - 74px); height: 66px; }
+  #how-it-works .n1 .side { left: 46px; width: calc(100% + var(--gap) - 62px); }
+  #how-it-works .rocket { display: block; width: 54px; left: 50%; top: 14px; transform: rotate(74deg); }
+  #how-it-works .note { margin-left: calc((100% - var(--j)) / 2); }
+}
+@media (min-width: 1240px) { #how-it-works { --gap: 28px; } }
+
+/* ===== point-of-view: one sentence, the lines grow. The only text on the page that is larger than the H1 ===== */
+#point-of-view { padding: 48px 0 30px; }
+#point-of-view h2 { line-height: 1; }
+#point-of-view h2 span { display: block; white-space: nowrap; }
+#point-of-view .l1 { color: var(--amber); font-size: clamp(20px, 6.2vw, 34px); }
+#point-of-view .l2 { margin-top: 8px; font-size: clamp(29px, 9.2vw, 62px); }
+#point-of-view .l3 { margin-top: 4px; font-size: clamp(42px, 14vw, 92px); letter-spacing: 0; }
+#point-of-view p { margin: 18px 0 0; color: var(--soft); text-wrap: pretty; }
+@media (min-width: 720px) {
+  #point-of-view { padding: 104px 0 60px; }
+  #point-of-view .l2 { margin-top: 12px; }
+  #point-of-view p { margin-top: 28px; max-width: 560px; font-size: var(--fs-lede); }
+}
+@media (min-width: 1200px) {
+  #point-of-view .l1 { font-size: 40px; }
+  #point-of-view .l2 { font-size: 70px; }
+  #point-of-view .l3 { font-size: 124px; }
+  #point-of-view p { margin-left: calc(50% + 26px); } /* the left edge of the words of fact 3: half the row + line 2px + space 24px */
+}
+
+/* ===== promise-strip: four facts between thin lines, no ticks ===== */
+#promise-strip { padding-bottom: 40px; }
+#promise-strip ul { list-style: none; margin: 0; padding: 0; }
+#promise-strip li { padding: 10px 0; border-top: 2px solid var(--line); color: var(--soft); font-size: 17px; line-height: 1.35; text-wrap: balance; }
+@media (min-width: 720px) {
+  #promise-strip { padding-bottom: 80px; }
+  #promise-strip ul { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 0; }
+  #promise-strip li { padding: 2px 12px 2px 24px; border-top: 0; border-left: 2px solid var(--line); }
+}
+@media (min-width: 720px) and (max-width: 919px) { #promise-strip li { padding-right: calc(100% - 262px); } } /* all four facts in two lines */
+@media (min-width: 1200px) { #promise-strip ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ===== features: big rows that change side. Chapter 01 is on the light surface, which ends in a curve (the only curve on the page).
+   --pic = width of the pictures, --gap = space to the text, --curve = height of the curve ===== */
+#features { --curve: 30px; padding-bottom: 40px; }
+#features .day { position: relative; padding: 44px 0 14px; background: var(--paper); color: var(--paper-ink); }
+#features .day::after { content: ""; position: absolute; left: -12%; width: 124%; top: calc(100% - 24px); height: calc(var(--curve) + 24px); background: var(--paper); border-radius: 0 0 50% 50% / 0 0 var(--curve) var(--curve); } /* starts 24px higher, so no thin line shows at the join */
+#features .day .wrap { position: relative; z-index: 1; }
+#features h2 { margin-bottom: 26px; }
+#features .night { display: grid; gap: 40px; padding-top: calc(var(--curve) + 34px); }
+#features .row { position: relative; }
+#features .num { position: absolute; right: 0; top: -8px; color: var(--line); font: 400 56px/1 var(--display); }
+#features .day .num, #features .day .label, #features .day .cap { color: var(--paper-muted); }
+#features .label { line-height: 1.4; }
+#features h3 { margin-top: 2px; padding-right: 66px; font-size: 23px; }
+#features .sub, #features .pts { text-wrap: pretty; }
+#features .sub { margin: 6px 0 0; color: var(--soft); line-height: 1.35; }
+#features .pts { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; color: var(--soft); font-size: 17px; line-height: 1.35; }
+#features .pts li { padding-top: 6px; border-top: 2px solid var(--line); }
+#features .day .sub, #features .day .pts { color: var(--paper-ink); }
+#features .day .pts li { border-color: var(--paper-line); }
+#features .shot { margin-top: 12px; }
+#features .night .picture { padding: 10px 0; }
+#features .day .num { opacity: .4; }
+#features .day .picture { border-color: var(--space); background: var(--paper); }
+#features .cap { margin-top: 6px; text-align: center; }
+#features .go { display: flex; margin-top: 20px; }
+@media (max-width: 719px) { #features .r4 .shot { display: none; } }
+@media (min-width: 720px) {
+  #features { --curve: 80px; --pic: min(400px, 50vw); --gap: 32px; padding-bottom: 80px; }
+  #features .day { padding: 72px 0 20px; }
+  #features h2 { margin-bottom: 40px; }
+  #features .night { gap: 72px; padding-top: calc(var(--curve) + 68px); }
+  #features .row { display: grid; grid-template-columns: minmax(0, 1fr) var(--pic); column-gap: var(--gap); }
+  #features .flip { grid-template-columns: var(--pic) minmax(0, 1fr); }
+  #features .flip .shot { order: -1; }
+  #features .shot { margin-top: 0; }
+  #features .night .picture { padding: 14px 0; }
+  #features .num { position: static; display: block; margin: 0 0 8px -4px; font-size: 96px; }
+  #features h3 { padding-right: 0; font-size: 28px; }
+  #features .sub { margin-top: 12px; line-height: 1.4; }
+  #features .pts { margin-top: 18px; gap: 12px; line-height: 1.4; }
+  #features .pts li { padding-top: 12px; }
+  #features .cap { margin-top: 8px; }
+  #features .go { display: inline-flex; margin-top: 28px; }
+}
+@media (min-width: 960px) { #features { --pic: 440px; --gap: 56px; } }
+@media (min-width: 1200px) {
+  #features { --curve: 130px; --pic: 480px; --gap: 96px; padding-bottom: 104px; }
+  #features .day { padding: 88px 0 10px; }
+  #features .night { gap: 88px; padding-top: calc(var(--curve) + 72px); }
+  #features .row { align-items: end; }
+  #features .r1 { align-items: center; }
+  #features .words { max-width: 500px; }
+  #features .num { margin-left: -6px; font-size: 136px; }
+  #features h3 { font-size: 34px; }
+  #features .sub { font-size: var(--fs-lede); }
+  #features .pts { font-size: var(--fs-body); }
+}
+
+/* ===== faq: the second light section, straight edges. Two separate columns from 960px, so an open answer moves only its own column ===== */
+#faq { padding: 40px 0; background: var(--paper); color: var(--paper-ink); color-scheme: light; }
+#faq h2 { margin-bottom: 18px; }
+#faq details { border-top: 2px solid var(--paper-line); }
+#faq .last { border-bottom: 2px solid var(--paper-line); }
+#faq summary { position: relative; display: block; min-height: 48px; margin: 0 -8px; padding: 12px 48px 12px 8px; font-weight: 900; line-height: 24px; cursor: pointer; list-style: none; text-wrap: balance; }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary::before, #faq summary::after { content: ""; position: absolute; right: 12px; top: 22px; width: 18px; height: 4px; border-radius: 2px; background: var(--paper-link); } /* plus when closed, minus when open */
+#faq details:not([open]) > summary::after { transform: rotate(90deg); }
+#faq summary:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+#faq summary:focus-visible { outline-offset: -3px; } /* inside the row, so the ring touches neither the question nor the answer below it */
+#faq details p { margin: 0; padding: 4px 0 18px; max-width: 620px; color: var(--paper-muted); text-wrap: pretty; }
+#faq a { color: var(--paper-link); }
+@media (hover: hover) { #faq a:hover { color: var(--paper-ink); } }
+#faq a:focus-visible, #faq summary:focus-visible { outline-color: var(--paper-link); }
+@media (max-width: 359px) { #faq h2 { font-size: 27px; } } /* one line at 320px */
+@media (prefers-reduced-motion: no-preference) { #faq summary::after { transition: transform .2s; } }
+@media (min-width: 720px) {
+  #faq { padding: 88px 0 96px; }
+  #faq h2 { margin-bottom: 36px; }
+  #faq summary { min-height: 60px; padding: 17px 44px 17px 8px; line-height: 26px; }
+  #faq summary::before, #faq summary::after { top: 28px; }
+}
+@media (min-width: 960px) { /* two columns only where an answer has about 55 characters or more in a line */
+  #faq .cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; align-items: start; }
+  #faq .col { border-bottom: 2px solid var(--paper-line); }
+  #faq .last { border-bottom: 0; }
+}
+@media (min-width: 1080px) { #faq .cols { column-gap: 64px; } #faq summary { font-size: 20px; } }
+
+/* ===== guides-for-parents-and-teachers: a quiet link list on navy. The space below it comes from the last block ===== */
+#guides-for-parents-and-teachers { padding-top: 44px; }
+#guides-for-parents-and-teachers h2 { margin-bottom: 16px; }
+#guides-for-parents-and-teachers ul { list-style: none; margin: 0; padding: 0; }
+#guides-for-parents-and-teachers li { padding: 2px 0 12px; border-top: 2px solid var(--line); }
+#guides-for-parents-and-teachers li h3 { font: 900 18px/24px var(--body); letter-spacing: 0; }
+#guides-for-parents-and-teachers a:focus-visible { outline-offset: -3px; } /* with the 8px at the sides, the ring touches no text */
+@media (hover: hover) { #guides-for-parents-and-teachers a:hover { color: var(--ink); } }
+#guides-for-parents-and-teachers a { display: inline-block; margin: 0 -8px; padding: 10px 8px; font-weight: 900; line-height: 24px; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+#guides-for-parents-and-teachers p { margin: 0; color: var(--soft); line-height: 1.4; text-wrap: pretty; }
+#guides-for-parents-and-teachers .teach { margin-top: 8px; padding-top: 14px; border-top: 2px solid var(--line); }
+#guides-for-parents-and-teachers .teach p { margin-top: 6px; }
+@media (min-width: 720px) {
+  #guides-for-parents-and-teachers { padding-top: 88px; }
+  #guides-for-parents-and-teachers h2 { margin-bottom: 36px; }
+  #guides-for-parents-and-teachers ul { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+  #guides-for-parents-and-teachers li { padding: 8px 0 0; }
+  #guides-for-parents-and-teachers .teach { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: 40px; margin-top: 44px; padding-top: 20px; }
+  #guides-for-parents-and-teachers .teach p { grid-column: 2; grid-row: 1 / 3; margin: 0; }
+  #guides-for-parents-and-teachers .teach a { grid-column: 1; place-self: start; }
+}
+@media (min-width: 1080px) {
+  #guides-for-parents-and-teachers ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+  #guides-for-parents-and-teachers .teach { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 32px; }
+  #guides-for-parents-and-teachers .teach p { grid-column: 2 / 4; }
+}
+
+/* ===== final-cta: the page lands, and the footer is the ground. The only centred block.
+   --z = size of Zib, --r = radius of the planet behind Zib, --g = height of the curved ground ===== */
+#final-cta { --z: 104px; --r: 66px; --g: 44px; padding-top: 48px; text-align: center; }
+#final-cta .lead { margin-top: 10px; text-wrap: balance; }
+#final-cta .go { display: grid; gap: 8px; margin-top: 20px; }
+#final-cta .land { position: relative; height: calc(var(--r) * 1.62 + var(--g)); margin-top: 26px; overflow: hidden; }
+#final-cta .land svg { position: absolute; left: 50%; overflow: visible; }
+#final-cta .land .planet { width: calc(var(--r) * 3.3); bottom: calc(var(--g) - 4px + var(--r) * .62); transform: translate(-50%, 50%); }
+#final-cta .land .zib { width: var(--z); bottom: calc(var(--g) - var(--z) * .12); transform: translateX(-50%); }
+#final-cta .land .ground { left: 0; bottom: -1px; width: 100%; height: calc(var(--g) + 1px); }
+@media (min-width: 720px) {
+  #final-cta { --z: 176px; --r: 112px; --g: 84px; padding-top: 80px; }
+  #final-cta .go { justify-items: center; margin-top: 28px; }
+  #final-cta .land { margin-top: 44px; }
+}
+@media (min-width: 1080px) { #final-cta { --z: 190px; --r: 122px; --g: 104px; } }
+
+/* ===== footer: stands on the ground of the last block ===== */
+#footer { padding: 8px 0 calc(20px + env(safe-area-inset-bottom)); background: var(--deep); color: var(--muted); font-size: var(--fs-small); line-height: 1.4; text-align: center; }
+#footer p, #footer ul { margin: 0; padding: 0; list-style: none; }
+#footer .name { color: var(--ink); font: 400 20px/1.2 var(--display); letter-spacing: var(--ls-display); }
+#footer ul { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 4px; column-gap: 18px; }
+#footer .links { column-gap: 24px; }
+#footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--soft); font-weight: 800; text-underline-offset: 3px; }
+@media (max-width: 719px) { #footer a { margin: 0 -8px; padding: 0 8px; } #footer a:focus-visible { outline-offset: -3px; } } /* the ring touches no line above or below */
+@media (hover: hover) { #footer a:hover { color: var(--ink); text-decoration-thickness: 2px; } }
+@media (min-width: 720px) {
+  #footer { padding: 6px 0 26px; }
+  #footer .made { display: flex; justify-content: center; align-items: center; gap: 18px; }
 }
 </style>
 </head>
-<body>
-<div class="wrap">
-  <header>
-    <a class="logo" href="./"><img src="icons/icon-192.png" alt="" width="40" height="40">Times Galaxy</a>
-  </header>
-
-  <main>
-    <div class="hero">
-      <div>
-        <h1>Master your times tables, 5 minutes a day</h1>
-        <div class="chips"><span>Free to play</span><span>No ads, no account</span><a href="./privacy/">Privacy first</a></div>
-        <p class="lead">A free space game for children aged 8–9. Fly through 12 planets, one for each times table, until every multiplication fact is quick and sure.</p>
-        <div class="cta">
-          <a class="btn" href="./play/">Play free</a>
-          <span class="small">No account. No ads.<br>iPad, Chromebook, phone or computer.</span>
-        </div>
+<body class="lp">
+<svg class="stars" aria-hidden="true"><circle class="e" cx="0.5%" cy="14%" r="1.2" fill="#fff" opacity="0.67"/><circle class="e" cx="99.2%" cy="9%" r="1.2" fill="#fff" opacity="0.6"/><circle class="e" cx="99.1%" cy="47%" r="1.6" fill="#fff" opacity="0.5"/><circle class="e" cx="0.5%" cy="72%" r="1.6" fill="#fff" opacity="0.45"/><circle class="e" cx="99.2%" cy="88%" r="1.2" fill="#fff" opacity="0.55"/><circle class="w" cx="3.2%" cy="30%" r="1.6" fill="#fff" opacity="0.5"/><circle class="w" cx="2%" cy="55%" r="1.2" fill="#fff" opacity="0.6"/><circle class="w" cx="3.6%" cy="88%" r="1.2" fill="#fff" opacity="0.5"/><circle class="w" cx="96.6%" cy="22%" r="1.6" fill="#fff" opacity="0.5"/><circle class="w" cx="98%" cy="66%" r="1.2" fill="#fff" opacity="0.6"/><circle class="w" cx="96.8%" cy="93%" r="1.6" fill="#fff" opacity="0.45"/></svg>
+<header id="nav">
+  <nav class="wrap" aria-label="Main">
+    <a class="nav-logo" href="./"><svg width="46" height="46" viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(-3 60 70)"><path d="M20 80 L10 96 M100 80 L110 96" fill="none" stroke="#B8FF3D" stroke-width="4" stroke-linecap="round"/><path d="M46 32 L36 10 M74 32 L84 10" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36" cy="10" r="7" fill="#FF4FD8" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="84" cy="10" r="7" fill="#FF4FD8" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="60" cy="70" rx="44" ry="40" fill="#B8FF3D" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 92 Q60 118 100 80 Q96 104 60 110 Q36 108 28 92 Z" fill="#86C81C"/><circle cx="44" cy="62" r="13" fill="#fff" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="46.6" cy="63.3" r="6.5" fill="#0B1033"/><circle cx="48.875" cy="60.7" r="1.95" fill="#fff"/><circle cx="76" cy="62" r="13" fill="#fff" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="78.6" cy="63.3" r="6.5" fill="#0B1033"/><circle cx="80.875" cy="60.7" r="1.95" fill="#fff"/><ellipse cx="34" cy="78" rx="6" ry="3.6" fill="#FF8FE6"/><ellipse cx="86" cy="78" rx="6" ry="3.6" fill="#FF8FE6"/><path d="M48 82 Q60 96.4 72 82" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g></svg>Times Galaxy</a>
+    <a class="nav-link" href="#how-it-works">How it works</a>
+    <a class="nav-link" href="#faq">Questions</a>
+    <a class="nav-link" href="./parents/">For parents</a>
+    <a class="btn btn-nav" href="./play/" data-press="nav">Play free</a>
+  </nav>
+</header>
+<main>
+<section id="hero">
+  <div class="wrap">
+    <p class="label">Multiplication for ages 8 to 9</p>
+    <h1>A free times tables game, about <span class="keep">5&nbsp;minutes</span> a day</h1>
+    <p class="lead">One short mission a day. When the day's play is done, Zib the alien sleeps until tomorrow.</p>
+    <div class="hero-cta">
+      <a class="btn" href="./play/" data-press="hero">Play free</a>
+      <p class="small">Free to play. No account. No ads. A <span class="keep">grown-up</span> does a short setup first.</p>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-planet" viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="h10"><circle cx="60" cy="60" r="40"/></clipPath></defs><circle cx="60" cy="60" r="40" fill="#B8FF3D" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#86C81C" clip-path="url(#h10)"/><circle cx="60" cy="60" r="40" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="60" cy="64" rx="60" ry="14" fill="none" stroke="#0B1033" stroke-width="10" transform="rotate(-12 60 64)"/><ellipse cx="60" cy="64" rx="60" ry="14" fill="none" stroke="#FFB547" stroke-width="6" transform="rotate(-12 60 64)"/></svg>
+      <svg class="hero-path low" viewBox="0 0 1000 110" preserveAspectRatio="none" aria-hidden="true"><path d="M1000 30 C 820 93 640 76 480 52 C 300 25 40 17 24 108" fill="none" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke" stroke="#3A4590" stroke-dasharray="1 15"/><path d="M1000 30 C 940 51 880 64 820 69" fill="none" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke" stroke="#3DE0FF"/></svg>
+      <svg class="hero-path wide" viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true"><path d="M1000 170 C 900 212 800 200 700 130 C 560 30 380 10 240 34 C 110 56 40 130 26 256" fill="none" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke" stroke="#3A4590" stroke-dasharray="1 15"/><path d="M1000 170 C 952 190 906 198 860 194" fill="none" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke" stroke="#3DE0FF"/></svg>
+      <picture class="picture">
+        <source media="(min-width: 720px)" srcset="img/question-7x6-wide.webp" width="960" height="1199">
+        <img src="img/question-7x6-phone.webp" width="780" height="705" fetchpriority="high" alt="A question in the game: 7&nbsp;×&nbsp;6, with a box for the answer. Zib says 'Super!'">
+      </picture>
+    </div>
+    <ul class="ticks" role="list">
+      <li>For Year 4 in England and Grade 3 in the US</li>
+      <li>A space game with 12 planets, one for each times table from 1 to 12</li>
+      <li>Opens in the browser, with nothing to install</li>
+    </ul>
+    <p class="hero-second"><a class="textlink" href="./for-teachers/">Guide for teachers</a></p>
+  </div>
+</section>
+<section id="how-it-works">
+  <div class="wrap">
+    <div class="head">
+      <svg class="fly gutter" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M5 100 L5 0" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+      <h2>The game picks the questions for the day</h2>
+      <p class="lead">You do the setup: a first name if you like, and a few settings. Then you hand over the device, and Zib, the alien co-pilot, asks the first questions.</p>
+    </div>
+    <div class="touch"><svg class="fly land" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0 C 100 60 0 30 0 100" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" stroke-dashoffset="-15" vector-effect="non-scaling-stroke"/></svg></div>
+    <ol class="journey" role="list">
+      <li class="step n1">
+        <span class="num" aria-hidden="true">1</span>
+        <div class="words"><h3>Take the first flight</h3><p>On day one, Zib asks up to two hard facts from each times table, like 4&nbsp;×&nbsp;7, to see which tables your child seems to know already. The button 'I don't know this one yet' is always there.</p></div>
+        <div class="picture shot s1"><div class="win"><img src="img/first-flight-4x7.webp" width="585" height="855" loading="lazy" alt="The first flight asks 4&nbsp;×&nbsp;7. Under it is a button that says 'I don't know this one yet'."></div></div>
+        <svg class="fly down" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M5 0 L5 100" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="fly side" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 C 40 4 60 20 72 44 C 80 60 90 62 100 60" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+      </li>
+      <li class="step n2">
+        <span class="num" aria-hidden="true">2</span>
+        <div class="words"><h3>Press the big button</h3><p>The map has a planet for each times table and one big button for what comes next. In this picture, that's planet&nbsp;×6.</p></div>
+        <div class="picture shot s2"><div class="win"><img src="img/planet-map.webp" width="585" height="855" loading="lazy" alt="The planet map: a flight path to planet ×6, and a big button that says 'Launch to ×6'."></div></div>
+        <svg class="fly down" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M5 0 L5 100" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="fly side" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C 34 66 52 56 66 32 C 76 14 88 8 100 10" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="rocket" viewBox="-2 -2 48 64" aria-hidden="true"><path d="M18 46 L22 60 L26 46 Z" fill="#FFB547" stroke="#0B1033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 34 L2 48 L12 46 Z M32 34 L42 48 L32 46 Z" fill="#C92AA8" stroke="#0B1033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 2 C34 14 36 30 32 46 H12 C8 30 10 14 22 2 Z" fill="#FF4FD8" stroke="#0B1033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M27 10 C33 20 33 34 32 46 H24 C27 34 29 22 27 10 Z" fill="#C92AA8"/><rect x="16" y="16" width="12" height="12" rx="4" fill="#fff" stroke="#0B1033" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      </li>
+      <li class="step n3">
+        <span class="num" aria-hidden="true">3</span>
+        <div class="words"><h3>Play the mission</h3><p>Your child types the answers. On a new planet, a new fact starts with a picture and a trick. For 6&nbsp;×&nbsp;9, start with 5&nbsp;×&nbsp;9 and add 9&nbsp;more.</p></div>
+        <div class="picture shot s3"><div class="win"><img src="img/new-fact-6x9.webp" width="585" height="855" loading="lazy" alt="A new fact card: rows of dots for 6&nbsp;×&nbsp;9 = 54, and the trick '5&nbsp;×&nbsp;9 = 45, plus 9 more = 54'."></div></div>
+        <svg class="fly down" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M5 0 L5 100" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="fly side" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 C 40 4 60 20 72 44 C 80 60 90 62 100 60" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+        <svg class="fly back" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0 C 96 34 70 26 50 28 C 24 30 0 24 0 60" fill="none" stroke="#3A4590" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15" vector-effect="non-scaling-stroke"/></svg>
+      </li>
+      <li class="step n4">
+        <span class="num" aria-hidden="true">4</span>
+        <div class="words"><h3>Zib goes to sleep</h3><p>On most days, Zib offers a short bonus after the mission. When both are done, Zib sleeps until tomorrow.</p></div>
+        <div class="picture shot s4"><div class="win"><img src="img/zib-asleep.webp" width="585" height="855" loading="lazy" alt="Zib is asleep. The speech bubble says 'Great flying, Mia! See you tomorrow.'"></div></div>
+      </li>
+    </ol>
+    <p class="small note">The pictures on this page show the real game with an example player.</p>
+  </div>
+</section>
+<section id="point-of-view">
+  <div class="wrap">
+    <h2><span class="l1">A few minutes of times tables </span><span class="l2">shouldn't take over </span><span class="l3">a family's day.</span></h2>
+    <p>Sometimes the hardest part of times tables is getting started. In Times Galaxy, one short mission is ready each day, and the day's play has an end.</p>
+  </div>
+</section>
+<section id="promise-strip">
+  <div class="wrap">
+    <ul role="list">
+      <li>Your child's name and answers stay on the device</li>
+      <li>The game works offline after the first visit</li>
+      <li>On an iPad, Chromebook, phone or computer</li>
+      <li>No email address and no cookies</li>
+    </ul>
+  </div>
+</section>
+<section id="features">
+  <div class="day"><div class="wrap">
+    <h2>What you see, and what your child sees</h2>
+    <div class="row r1">
+      <div class="words">
+        <span class="num" aria-hidden="true">01</span><p class="label">Grown-ups area</p><h3>See which facts were hard</h3>
+        <p class="sub">In the grown-ups area, you see which facts were hard, how often your child got each one right, and the average answer time.</p>
+        <ul class="pts" role="list">
+          <li>To open it, press and hold the lock on the map. Inside, there is also a grid with every fact.</li>
+          <li>You choose whether the tables go up to 10&nbsp;×&nbsp;10 or 12&nbsp;×&nbsp;12. You can also change the speed goal, which decides what counts as a quick answer, and turn Zib's voice on or off. Relaxed mode has no speed goal.</li>
+        </ul>
       </div>
-      <div>
-        <svg class="zib" viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(-3 60 70)"><path d="M20 70 L8 42" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path d="M100 70 L112 42" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path d="M20 70 L8 42 M100 70 L112 42" fill="none" stroke="#B8FF3D" stroke-width="4" stroke-linecap="round"></path><path d="M46 32 L36 10 M74 32 L84 10" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="36" cy="10" r="7" fill="#FF4FD8" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="84" cy="10" r="7" fill="#FF4FD8" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><ellipse cx="60" cy="70" rx="44" ry="40" fill="#B8FF3D" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></ellipse><path d="M28 92 Q60 118 100 80 Q96 104 60 110 Q36 108 28 92 Z" fill="#86C81C"></path><path d="M31 64 Q44 47 57 64" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path d="M63 64 Q76 47 89 64" fill="none" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><ellipse cx="34" cy="78" rx="6" ry="3.6" fill="#FF8FE6"></ellipse><ellipse cx="86" cy="78" rx="6" ry="3.6" fill="#FF8FE6"></ellipse><path d="M48 82 Q60 103.6 72 82 Z" fill="#FF6B6B" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path d="M52.8 90.4 Q60 98.8 67.2 90.4" fill="#FF4FD8" stroke="none"></path></g></svg>
-        <div class="planets" aria-hidden="true"><svg viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="pc1_0"><circle cx="60" cy="60" r="40"></circle></clipPath></defs><circle cx="60" cy="60" r="40" fill="#FFB547" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#D9871C" clip-path="url(#pc1_0)"></path><circle cx="50" cy="52" r="14" fill="#D9871C" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="104" cy="30" r="7" fill="#fff" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle></svg><svg viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="pc2_1"><circle cx="60" cy="60" r="40"></circle></clipPath></defs><circle cx="60" cy="60" r="40" fill="#FF4FD8" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#C92AA8" clip-path="url(#pc2_1)"></path><path d="M60 20 Q50 60 60 100 L100 100 A40 40 0 0 0 100 20 Z" fill="#C92AA8" clip-path="url(#pc2_1)"></path></svg><svg viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="pc10_2"><circle cx="60" cy="60" r="40"></circle></clipPath></defs><circle cx="60" cy="60" r="40" fill="#B8FF3D" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#86C81C" clip-path="url(#pc10_2)"></path><ellipse cx="60" cy="64" rx="60" ry="14" fill="none" stroke="#0B1033" stroke-width="10" transform="rotate(-12 60 64)"></ellipse><ellipse cx="60" cy="64" rx="60" ry="14" fill="none" stroke="#FFB547" stroke-width="6" transform="rotate(-12 60 64)"></ellipse></svg><svg viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="pc5_3"><circle cx="60" cy="60" r="40"></circle></clipPath></defs><circle cx="60" cy="60" r="40" fill="#3DE0FF" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#1FB0D0" clip-path="url(#pc5_3)"></path><rect x="10" y="28" width="100" height="6" rx="3" fill="#1FB0D0" clip-path="url(#pc5_3)" transform="rotate(-8 60 60)"></rect><rect x="10" y="42" width="100" height="6" rx="3" fill="#1FB0D0" clip-path="url(#pc5_3)" transform="rotate(-8 60 60)"></rect><rect x="10" y="56" width="100" height="6" rx="3" fill="#1FB0D0" clip-path="url(#pc5_3)" transform="rotate(-8 60 60)"></rect><rect x="10" y="70" width="100" height="6" rx="3" fill="#1FB0D0" clip-path="url(#pc5_3)" transform="rotate(-8 60 60)"></rect><rect x="10" y="84" width="100" height="6" rx="3" fill="#1FB0D0" clip-path="url(#pc5_3)" transform="rotate(-8 60 60)"></rect></svg><svg viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="pc3_4"><circle cx="60" cy="60" r="40"></circle></clipPath></defs><circle cx="60" cy="60" r="40" fill="#9B7BFF" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#6E4FD6" clip-path="url(#pc3_4)"></path><circle cx="44" cy="48" r="9" fill="#6E4FD6" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="72" cy="42" r="6" fill="#6E4FD6" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><circle cx="66" cy="74" r="11" fill="#6E4FD6" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle></svg><svg viewBox="-6 -6 132 132" aria-hidden="true"><defs><clipPath id="pc4_5"><circle cx="60" cy="60" r="40"></circle></clipPath></defs><circle cx="60" cy="60" r="40" fill="#FF8A5B" stroke="#0B1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></circle><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#D1572C" clip-path="url(#pc4_5)"></path><path d="M30 32 Q60 44 90 32 L84 22 Q60 14 36 22 Z" fill="#fff" clip-path="url(#pc4_5)"></path><path d="M30 88 Q60 76 90 88 L84 98 Q60 106 36 98 Z" fill="#fff" clip-path="url(#pc4_5)"></path></svg></div>
+      <div class="shot"><div class="picture"><img src="img/hard-facts-list.webp" width="960" height="784" loading="lazy" alt="A list with the title 'Facts that were hard'. Each line shows a fact, how often it was right and the average time."></div><p class="small cap">Example player</p></div>
+    </div>
+  </div></div>
+  <div class="night wrap">
+    <div class="row flip r2">
+      <div class="words">
+        <span class="num" aria-hidden="true">02</span><p class="label">Mistakes and reviews</p><h3>What happens after a wrong answer</h3>
+        <p class="sub">In a mission, a wrong answer shows the right one and how to get it. For 8&nbsp;×&nbsp;6, that's <span class="keep">5&nbsp;×&nbsp;8 = 40</span>, plus 8&nbsp;more.</p>
+        <ul class="pts" role="list">
+          <li>The same fact usually comes back a few questions later.</li>
+          <li>Facts also come back on later days, in either order: <span class="keep">7&nbsp;×&nbsp;8 or 8&nbsp;×&nbsp;7.</span></li>
+        </ul>
+      </div>
+      <div class="shot"><div class="picture"><img src="img/wrong-answer-8x6.webp" width="780" height="910" loading="lazy" alt="The answer 54 to 8&nbsp;×&nbsp;6 is wrong. The game shows 48 and '5&nbsp;×&nbsp;8 = 40, plus 8 more = 48'."></div></div>
+    </div>
+    <div class="row r3">
+      <div class="words">
+        <span class="num" aria-hidden="true">03</span><p class="label">Planet challenge</p><h3>First the facts, then the challenge</h3>
+        <p class="sub">When your child has worked through all the facts on a planet, its challenge opens the next day. It asks the whole times table. Pass it, and the planet is explored.</p>
+        <ul class="pts" role="list">
+          <li>After the last planet there is a certificate, and then a daily patrol that reviews the facts.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="picture"><img src="img/planet-challenge.webp" width="780" height="750" loading="lazy" alt="The planet challenge asks 6&nbsp;×&nbsp;9. Zib says 'The whole ×6 table. No timer!'"></div></div>
+    </div>
+    <div class="row flip r4">
+      <div class="words">
+        <span class="num" aria-hidden="true">04</span><p class="label">Hangar</p><h3>A rocket for every planet</h3>
+        <p class="sub">Each explored planet adds a rocket to the hangar. If your child seems to know a table in the first flight, its rocket comes at once.</p>
+        <ul class="pts" role="list">
+          <li>Right answers in missions and challenges earn crystals. Your child can swap them for new paint for the ship, or a <span class="keep">crown for Zib.</span></li>
+        </ul>
+        <a class="btn go" href="./play/" data-press="features">Play free</a>
+      </div>
+      <!-- below 720px the picture is hidden, and the empty source keeps the browser from loading it -->
+      <div class="shot"><picture class="picture"><source media="(max-width: 719px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="img/rocket-hangar.webp" width="780" height="755" loading="lazy" alt="The hangar: a rocket for each explored planet, and question marks for the others."></picture></div>
+    </div>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions and answers</h2>
+    <div class="cols">
+      <div class="col">
+        <details open><summary>Is Times Galaxy free?</summary><p>Yes. Times Galaxy is free to play, with no ads and no account.</p></details>
+        <details><summary>Do I need to install an app or log in?</summary><p>No. Times Galaxy runs in the web browser at timesgalaxy.app, on an iPad, Chromebook, phone or computer. It is not an App Store app. You don't need to log in or give an email address. A grown-up does a short setup first, then the child plays. After the first visit, the game also works offline.</p></details>
+        <details><summary>Which ages is it for?</summary><p>Mainly children aged 8 to 9: Year 4 in England, Grade 3 in the US. It can also be a first step for Year 3 (Grade 2), and a review for Years 5 and 6 (Grades 4 and 5).</p></details>
+        <details><summary>How long does it take each day?</summary><p>About 5&nbsp;minutes. There is one mission a day, about 20 questions. On most days, Zib offers a bonus of 8 questions after it. The bonus is optional, but Zib stays awake until it is done. On a day without a bonus, Zib goes to sleep after the mission. Then there is no more to play until tomorrow. The first day and the days with a planet challenge are a little different.</p></details>
+      </div>
+      <div class="col">
+        <details><summary>Is there a timer?</summary><p>There is no countdown on the screen, and the planet challenge has no timer. The game still measures the time: quick answers earn a bonus in missions and count towards gold, the top level for a planet. In the challenge, time does not decide whether the planet is passed. A grown-up can turn on relaxed mode, which has no speed goal.</p></details>
+        <details><summary>Where is my child's progress saved?</summary><p>Only in this browser, on this device. In the grown-ups area you can copy a save code and use it to move the progress to another device. The code is a copy, so make a new one from time to time. Clearing the browser data deletes the progress. On iPhone and iPad, add the game to the Home Screen before the first flight, because Safari may delete a website's data after 7 days without a visit. If your child has already played in Safari, use the save code to move the progress to the Home Screen version. Each browser holds the progress of one child.</p></details>
+        <details><summary>Is my child's data safe?</summary><p>Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere. Details are on the <a href="./privacy/">privacy page</a>.</p></details>
+        <details class="last"><summary>Can my child choose one times table?</summary><p>No. The game chooses the order. On day one, a short check called the first flight shows which tables your child seems to know. Those tables count as explored, but their facts still come back as reviews. A grown-up can set the tables up to 10 or up to 12.</p></details>
       </div>
     </div>
-
-    <section aria-labelledby="see">
-      <h2 id="see">See the game</h2>
-      <div class="shots">
-        <figure><img src="img/galaxy-map.png" width="585" height="1266" alt="The galaxy map: planets for the times tables on a path, the child's rocket at planet times 6, and a big Launch button."><figcaption>The galaxy map: one planet for each times table.</figcaption></figure>
-        <figure><img src="img/new-fact.png" width="585" height="1266" loading="lazy" alt="A new-fact card for 6 times 9: a dot picture of 5 rows of 9 plus 1 row, with the totals 45 and 54, and the trick 5 times 9 is 45, plus 9 more is 54."><figcaption>A new fact comes with a dot picture and a trick.</figcaption></figure>
-        <figure><img src="img/mission-complete.png" width="585" height="1266" loading="lazy" alt="Mission complete: Zib cheers, 17 of 17 correct, progress on planet times 6, the next thing to buy, and a 7-day streak."><figcaption>One short mission a day, then Zib goes to sleep.</figcaption></figure>
-      </div>
-    </section>
-
-    <section aria-labelledby="how">
-      <h2 id="how">How it works</h2>
-      <ol class="steps">
-        <li class="card"><h3>First flight</h3><p>Zib, the alien co-pilot, asks two hard facts from each times table. The tables your child already knows light up at once and give their rockets.</p></li>
-        <li class="card"><h3>One mission a day</h3><p>About 20 questions, 2–5 minutes. New facts come with a picture and a trick. Mistakes come back a few questions later, and old facts come back on later days.</p></li>
-        <li class="card"><h3>Planet challenge</h3><p>When every fact of a planet is ready, the challenge comes the next day: the whole table once, with no timer. Pass it and the next planet opens.</p></li>
-        <li class="card"><h3>Galaxy explored</h3><p>All 12 planets, up to 12 × 12, and a certificate. After that, a short daily patrol keeps the facts fresh.</p></li>
-      </ol>
-    </section>
-
-    <section aria-label="For parents and teachers">
-      <div class="two">
-        <div class="card">
-          <h2 style="font-size:28px">For parents</h2>
-          <ul class="ticks">
-            <li>No account, no ads, no email.</li>
-            <li>Progress stays on this device. A save code in the grown-ups area is your backup.</li>
-            <li>Works in the browser on iPad, Chromebook, phone and computer, and offline after the first visit.</li>
-            <li>The grown-ups area (press and hold the lock) shows every fact: learned, mastered and the hard ones.</li>
-            <li>Settings for 10 × 10 or 12 × 12, the speed goal, a relaxed mode with no speed goal, and Zib's voice.</li>
-          </ul>
-          <p style="margin:12px 0 0"><a href="./parents/">The guide for parents →</a></p>
-        </div>
-        <div class="card">
-          <h2 style="font-size:28px">For teachers</h2>
-          <ul class="ticks">
-            <li>Send the link home. Children practise for 5 minutes a day.</li>
-            <li>No login, no class codes, no pupil data to manage.</li>
-            <li>Every fact up to 12 × 12, both ways round (7 × 8 and 8 × 7), so it fits the Year 4 multiplication tables check in England.</li>
-            <li>Facts are reviewed on later days, so practice turns into quick recall.</li>
-          </ul>
-          <p style="margin:12px 0 0"><a href="./for-teachers/">The guide for teachers →</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section aria-labelledby="guides">
-      <h2 id="guides">Guides</h2>
-      <ul class="guides">
-        <li><a href="./times-tables-tricks/">Times tables tricks<small>One easy trick for every table from 1 to 12.</small></a></li>
-        <li><a href="./how-to-learn-times-tables-5-minutes-a-day/">Learn the times tables in 5 minutes a day<small>A simple daily plan for all multiplication facts.</small></a></li>
-        <li><a href="./year-4-multiplication-tables-check/">Year 4 multiplication tables check<small>What the MTC is and how to get ready.</small></a></li>
-        <li><a href="./for-teachers/">For teachers<small>Free practice at home: one link, no logins.</small></a></li>
-      </ul>
-    </section>
-    <section aria-labelledby="faq">
-      <h2 id="faq">Questions</h2>
-      <details><summary>Is Times Galaxy free?</summary><p>Yes. It is free to play, with no ads and no account.</p></details>
-      <details><summary>Which ages is it for?</summary><p>Mainly children aged 8–9 (Grade 3 in the US, Year 4 in the UK). It also works for Grade 2 as a first start, and for Grades 4–5 to fill gaps and get faster.</p></details>
-      <details><summary>How long does it take each day?</summary><p>About 5 minutes. There is one mission a day, about 20 questions, and an 8-question bonus on short days. Then Zib goes to sleep until tomorrow.</p></details>
-      <details><summary>Where is my child's progress saved?</summary><p>Only in this browser, on this device. In the grown-ups area you can copy a save code as a backup and load it on another device. On iPhone and iPad, add the game to the Home Screen so Safari keeps the progress.</p></details>
-      <details><summary>Is my child's data safe?</summary><p>Your child's name and answers stay on the device. There are no cookies, no ads and no account. Nothing your child types is sent anywhere. Details are on the <a href="./privacy/">privacy page</a>.</p></details>
-    </section>
-
-    <div class="end">
-      <a class="btn" href="./play/">Play free</a>
-    </div>
-  </main>
-
-  <footer>
-    <p>Times Galaxy · Free to play · No account · No ads · Progress stays on your device</p>
-    <p><a href="./parents/">For parents</a> · <a href="./for-teachers/">For teachers</a> · <a href="./privacy/">Privacy</a> · <a href="mailto:appsforparents@gmail.com">appsforparents@gmail.com</a> · Apps for Parents</p>
-  </footer>
-</div>
+  </div>
+</section>
+<section id="guides-for-parents-and-teachers">
+  <div class="wrap">
+    <h2>Guides for parents and teachers</h2>
+    <ul role="list">
+      <li><h3><a href="./times-tables-tricks/">Times tables tricks</a></h3><p>One trick for each table from <span class="keep">1 to 12.</span></p></li>
+      <li><h3><a href="./how-to-learn-times-tables-5-minutes-a-day/">How to learn the times tables: a <span class="keep">5-minute</span> daily plan</a></h3><p>What to do each day at home.</p></li>
+      <li><h3><a href="./year-4-multiplication-tables-check/">Year 4 multiplication tables check</a></h3><p>How the check in England works. Times Galaxy covers the tables in it, but it is not a copy of the check.</p></li>
+      <li><h3><a href="./parents/">Guide for parents</a></h3><p>How to set up the game, change the settings and use the save code.</p></li>
+    </ul>
+    <div class="teach"><h3>For teachers</h3><p>Send one link home: timesgalaxy.app. There is no login, and you have no class codes or pupil data to manage. There is no class view, so you can't see who has played.</p><a href="./for-teachers/">Guide for teachers</a></div>
+  </div>
+</section>
+<section id="final-cta">
+  <div class="wrap">
+    <h2>Ready for the first flight?</h2>
+    <p class="lead">After a short setup, your child meets Zib.</p>
+    <div class="go"><a class="btn" href="./play/" data-press="end">Play free</a><p class="small">Free to play. No account. No ads.</p></div>
+  </div>
+  <div class="land" aria-hidden="true">
+    <svg class="planet" viewBox="-6 -6 132 132"><defs><clipPath id="e4"><circle cx="60" cy="60" r="40"/></clipPath></defs><g transform="rotate(-14 60 60)"><circle cx="60" cy="60" r="40" fill="#FF8A5B"/><path d="M28 78 Q60 108 96 70 Q88 98 60 100 Q40 98 28 78 Z" fill="#D1572C" clip-path="url(#e4)"/><path d="M30 32 Q60 44 90 32 L84 22 Q60 14 36 22 Z" fill="#fff" clip-path="url(#e4)"/><path d="M30 88 Q60 76 90 88 L84 98 Q60 106 36 98 Z" fill="#fff" clip-path="url(#e4)"/><circle cx="60" cy="60" r="40" fill="none" stroke="#0B1033" stroke-width="4"/></g></svg>
+    <svg class="ground" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 Q50 -100 100 100 Z" fill="#1A2259"/></svg>
+    <svg class="zib" viewBox="0 0 120 120"><g transform="rotate(-3 60 70)" stroke-linejoin="round" stroke-linecap="round"><path d="M20 70 L8 42 M100 70 L112 42" fill="none" stroke="#B8FF3D" stroke-width="4"/><g stroke="#0B1033" stroke-width="4"><path d="M46 32 L36 10 M74 32 L84 10" fill="none"/><circle cx="36" cy="10" r="7" fill="#FF4FD8"/><circle cx="84" cy="10" r="7" fill="#FF4FD8"/><ellipse cx="60" cy="70" rx="44" ry="40" fill="#B8FF3D"/></g><path d="M28 92 Q60 118 100 80 Q96 104 60 110 Q36 108 28 92 Z" fill="#86C81C"/><path d="M31 64 Q44 47 57 64 M63 64 Q76 47 89 64" fill="none" stroke="#0B1033" stroke-width="4"/><ellipse cx="34" cy="78" rx="6" ry="3.6" fill="#FF8FE6"/><ellipse cx="86" cy="78" rx="6" ry="3.6" fill="#FF8FE6"/><path d="M48 82 Q60 103.6 72 82 Z" fill="#FF6B6B" stroke="#0B1033" stroke-width="4"/><path d="M52.8 90.4 Q60 98.8 67.2 90.4" fill="#FF4FD8"/></g></svg>
+  </div>
+</section>
+</main>
+<footer id="footer">
+  <div class="wrap">
+    <p class="name">Times Galaxy</p>
+    <ul role="list"><li>Free to play</li><li>No account</li><li>No ads</li></ul>
+    <ul class="links" role="list"><li><a href="./parents/">For parents</a></li><li><a href="./for-teachers/">For teachers</a></li><li><a href="./privacy/">Privacy</a></li></ul>
+    <div class="made"><p>Made by Apps for Parents</p><a href="mailto:appsforparents@gmail.com">appsforparents@gmail.com</a></div>
+  </div>
+</footer>
+<script>
+/* Movement (CSS part "movement"). Hides only what is still below the screen, and shows it when it comes in.
+   The very large top margin also counts a part that a jump (#faq, End key, back button) has passed. */
+(function () {
+  if (!("IntersectionObserver" in window) || !matchMedia("(prefers-reduced-motion: no-preference)").matches) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      e.target.classList.add("come");
+      e.target.classList.remove("wait");
+    });
+  }, { rootMargin: "1000000px 0px 0px 0px" });
+  document.querySelectorAll("#how-it-works .journey, #final-cta .land").forEach(function (el) {
+    if (el.getBoundingClientRect().top < innerHeight) return;
+    el.classList.add("wait");
+    io.observe(el);
+  });
+})();
+</script>
 <script>
 // offline play after the first visit (same worker as the game)
 try { if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function () {}); } catch (e) {}
 </script>
-<script type="module" src="landing-view.js" data-page="home"></script>
+<script type="module" src="landing-view.js?v=2" data-page="home"></script>
 </body>
 </html>

@@ -41,7 +41,7 @@ footer a { color: inherit; }
   <a class="logo" href="../"><img src="../icons/icon-192.png" alt="" width="36" height="36">Times Galaxy</a>
   <main>
     <h1>Privacy</h1>
-    <p class="muted">Last updated: 17 October 2026 · early version</p>
+    <p class="muted">Last updated: 31 December 2026 · early version</p>
 
     <div class="card"><p><strong>Short version:</strong> your child's name, answers and progress stay on your device. We do not get them. There is no account, no cookies and no ads. We count anonymous events, like “a mission was finished”, to learn if the game works.</p></div>
 
@@ -60,8 +60,8 @@ footer a { color: inherit; }
 
     <h2>Zib's voice</h2>
     <ul>
-      <li>Zib speaks with the speech voices of your device. The game picks a voice that runs on the device, so the spoken words are not sent to a speech service.</li>
-      <li>If your browser has no such voice, Zib still speaks, but says “pilot” instead of the child's name.</li>
+      <li>The game looks for an English voice that runs on your device. With such a voice, the spoken words are not sent to a speech service.</li>
+      <li>If the game finds no such voice, Zib speaks with the standard voice of your browser. This may be an online voice. Then the words Zib says, including any questions and correct answers read aloud, are sent to the speech service of that voice. Zib then says “pilot” instead of the child's name.</li>
     </ul>
 
     <h2>What we do not do</h2>
@@ -74,19 +74,19 @@ footer a { color: inherit; }
     </ul>
 
     <h2>Usage counts</h2>
-    <p>We count anonymous events in the game to learn if it works for children: do they finish a mission, do they come back the next day. For this we use TelemetryDeck, a privacy-focused analytics service. Its code is a file on this site, and it sets no cookies. The home page, the page for parents and the guide pages each send one event when they open (“page opened”), with the name of the page (like “times-tables-tricks”), only the general details in the list below, and a random code that is made new each time and never saved. This privacy page sends nothing.</p>
+    <p>We count anonymous events in the game to learn if it works for children: do they finish a mission, do they come back the next day. For this we use TelemetryDeck, a privacy-focused analytics service. Its code is a file on this site, and it sets no cookies. The home page, the page for parents and the guide pages each send one event when they open (“page opened”), with the name of the page (like “times-tables-tricks”), only the general details in the list below, and a random code that is made new each time and never saved. The home page also sends one event when a “Play free” button is pressed, with the name of the button (like “hero”), the same general details and the same random code of that page load. This privacy page sends nothing.</p>
     <p>What is sent:</p>
     <ul>
       <li>The name of the event, for example “first flight finished”, “mission finished”, “planet challenge passed”, “came back on day 7”, “grown-ups area opened”, “save code copied”, “rating given”.</li>
-      <li>A few numbers and fixed names with some events: how many planets the first flight found, how many questions a mission had, how many new facts it showed, which planet (a times table, like “6”), how many tries a challenge took, the day number since the first use, the streak, the question number where the child stopped, and which item was bought in the Hangar with its crystal price.</li>
+      <li>A few numbers and fixed names with some events: how many planets the first flight found, how many questions the first flight or a mission had, how many new facts a mission showed, which planet (a times table, like “6”), how many tries a challenge took, how many facts were still missing after it, the day number since the first use, how many missions were finished before, the streak, the question number where the child stopped, and which item was bought in the Hangar with its crystal price.</li>
       <li>Ratings: on days 2, 7 and 14 your child can tap one of three faces after a mission, and in the grown-ups area you can give 1 to 5 stars and tap one fixed word (“too easy”, “too hard” or “wants to play again”). We get only that number, the word you tapped and the day number. There is no text field.</li>
-      <li>With every event: the type of device (iPad, iPhone, Android or computer), whether the game was opened from the Home Screen, and that this is the early version.</li>
+      <li>With every event: the type of device (iPad, iPhone, Android or computer), whether the game was opened from the Home Screen, and that this is the early version. Also a short random code for that page load, which is never saved.</li>
       <li>A random code made by the game on your device the first time it starts. It lets us count how many devices play, without knowing who. It is scrambled again (hashed) before it is sent, and TelemetryDeck stores only the scrambled form. “Reset this child” keeps it.</li>
       <li>What every browser sends with a web request: your browser and system version.</li>
     </ul>
     <p>What is never sent: the child's name, the answers, anything typed, the save code.</p>
-    <p>When there is no internet, the events wait on your device and are sent later.</p>
-    <p>Like any web request, these events reach TelemetryDeck from your IP address. TelemetryDeck uses the first part of it to guess the country and says it never stores IP addresses. We never see your IP address. TelemetryDeck rounds the time of each event to the hour and keeps the data on servers in Germany and the Netherlands.</p>
+    <p>When there is no internet, the events of the game wait on your device and are sent later. Events from the other pages are not saved or sent later.</p>
+    <p>Like any web request, these events reach TelemetryDeck from your IP address. TelemetryDeck uses the first part of it to guess the country and says it never stores IP addresses. We never see your IP address. TelemetryDeck rounds the time of each event to the hour and keeps the data on servers in the EU.</p>
 
     <h2>Hosting</h2>
     <p>The site is hosted on GitHub Pages. Like any web host, GitHub may log technical data such as your IP address when a page loads. We do not use that data.</p>

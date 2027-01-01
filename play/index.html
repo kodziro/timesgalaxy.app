@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Times Galaxy – times tables game</title>
-<meta name="description" content="Play Times Galaxy: a daily 5-minute times tables game for children aged 8–9. Free to play, no account, no ads.">
+<meta name="description" content="Play Times Galaxy: a times tables game for children aged 8–9, about 5 minutes a day. Free to play, no account, no ads.">
+<link rel="canonical" href="https://timesgalaxy.app/play/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Times Galaxy – times tables game">
+<meta property="og:description" content="Play Times Galaxy: a times tables game for children aged 8–9, about 5 minutes a day. Free to play, no account, no ads.">
+<meta property="og:url" content="https://timesgalaxy.app/play/">
+<meta property="og:site_name" content="Times Galaxy">
+<meta property="og:image" content="https://timesgalaxy.app/share-homepage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Times Galaxy: A free times tables game, about 5 minutes a day. Zib, a green alien, cheers in front of an orange planet, and a pink rocket flies on the right.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1033">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
@@ -424,10 +435,13 @@ textarea.copy { width: 100%; height: 120px; font-family: ui-monospace, monospace
       return en.filter(function (v) { return v.default; })[0] || en.filter(function (v) { return /GB|US/i.test(v.lang); })[0] || en[0] || null;
     } catch (e) { return null; }
   }
+  // Lines made for the screen hold the name in its HTML form (D&#39;Arcy), so both forms are replaced and the rest is turned back into plain text.
+  function unesc(s) { return String(s).replace(/&(amp|lt|gt|quot|#39);/g, function (m, c) { return { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'" }[c]; }); }
   function say(text) {
     if (!S || !S.voice || !window.speechSynthesis) return;
     try {
-      var v = localVoice(); if (!v && S.name) text = text.split(S.name).join("pilot");
+      var v = localVoice(), off = !v && S.name; if (off) text = text.split(esc(S.name)).join("pilot").split(S.name).join("pilot");
+      text = unesc(text); if (off) text = text.split(S.name).join("pilot");
       window.speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(text.replace(/×/g, " times ")); if (v) u.voice = v; u.rate = 1; u.pitch = 1.25; window.speechSynthesis.speak(u);
     } catch (e) {}
   }
